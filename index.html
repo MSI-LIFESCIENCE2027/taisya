@@ -657,7 +657,7 @@
                             <button class="blank-node w-full px-2 py-1 rounded-lg text-xs font-bold bg-white border-2 border-dashed border-rose-500 text-rose-900 shadow-sm" data-track="resp" data-stage="etc" data-idx="4">⑤ 最終受容体</button>
                         </div>
                     </foreignObject>
-                    <line x1="484" y1="292" x2="484" y2="309" stroke="#64748b" stroke-width="2.5" marker-end="url(#resp-arrowOut)" />
+                    <line x1="484" y1="282" x2="484" y2="309" stroke="#64748b" stroke-width="2.5" marker-end="url(#resp-arrowOut)" />
                     <foreignObject x="426" y="313" width="116" height="40">
                         <div xmlns="http://www.w3.org/1999/xhtml">
                             <button class="blank-node w-full px-2 py-1 rounded-lg text-xs font-bold bg-white border-2 border-dashed border-sky-500 text-sky-900 shadow-sm" data-track="resp" data-stage="etc" data-idx="5">⑥ できる物質</button>
@@ -733,7 +733,7 @@
                     <ellipse cx="400" cy="225" rx="345" ry="180" fill="#ecfdf5" stroke="#059669" stroke-width="6" />
                     <text x="400" y="30" text-anchor="middle" font-size="13" font-weight="700" fill="#065f46">葉緑体（二重膜：外膜・内膜の内側がストロマ）</text>
 
-                    <ellipse id="photo-zone-stroma" cx="400" cy="225" rx="330" ry="165" fill="url(#photo-stromaGrad)" stroke="#d97706" stroke-width="4" stroke-dasharray="10 6" pointer-events="all" class="locked-zone" />
+                    <ellipse id="photo-zone-stroma" cx="400" cy="225" rx="330" ry="165" fill="url(#photo-stromaGrad)" stroke="#d97706" stroke-width="4" stroke-dasharray="10 6" class="locked-zone" />
                     <text x="580" y="138" text-anchor="middle" font-size="16" font-weight="800" fill="#92400e" pointer-events="none">ストロマ</text>
                     <text x="580" y="158" text-anchor="middle" font-size="12" font-weight="600" fill="#b45309" pointer-events="none">（カルビン回路の場）</text>
 
@@ -1258,7 +1258,7 @@
                     <text x="536" y="215" font-size="11.5" font-weight="800" fill="#1e40af">（C3 × 2）</text>
 
                     <line x1="400" y1="232" x2="400" y2="320" stroke="#d97706" stroke-width="3.5" marker-end="url(#ferm-arrowAmberA)" />
-                    <text x="380" y="280" text-anchor="end" font-size="12" font-weight="800" fill="#b45309">脱炭酸</text>
+                    <text x="380" y="258" text-anchor="end" font-size="12" font-weight="800" fill="#b45309">脱炭酸</text>
 
                     <line x1="400" y1="278" x2="295" y2="278" stroke="#e11d48" stroke-width="2.5" marker-end="url(#ferm-arrowRoseA)" />
                     <foreignObject x="135" y="258" width="154" height="40">
@@ -2087,11 +2087,6 @@
 
                     <line x1="220" y1="224" x2="220" y2="256" stroke="#7c3aed" stroke-width="3" marker-end="url(#cam-cyc-arrowViolet)" />
 
-                    <!-- 液胞（夜間〜昼間をまたぐ貯蔵庫） -->
-                    <rect x="116" y="260" width="568" height="44" rx="14" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="6 4" />
-                    <text x="220" y="287" text-anchor="middle" font-size="11.5" font-weight="800" fill="#5b21b6">リンゴ酸を蓄積</text>
-                    <text x="580" y="287" text-anchor="middle" font-size="11.5" font-weight="800" fill="#5b21b6">リンゴ酸を放出</text>
-
                     <!-- 右：昼間ゾーン -->
                     <rect x="416" y="84" width="328" height="232" rx="20" fill="#fffbeb" stroke="#f59e0b" stroke-width="2.5" />
                     <foreignObject x="500" y="96" width="160" height="38">
@@ -2106,6 +2101,11 @@
                     <rect x="456" y="170" width="248" height="54" rx="12" fill="#ccfbf1" stroke="#0d9488" stroke-width="2" />
                     <text x="580" y="193" text-anchor="middle" font-size="12" font-weight="800" fill="#115e59">脱炭酸 → カルビン回路</text>
                     <text x="580" y="211" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">CO₂を利用して有機物を合成</text>
+
+                    <!-- 液胞（夜間〜昼間をまたぐ貯蔵庫） -->
+                    <rect x="116" y="260" width="568" height="44" rx="14" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5" stroke-dasharray="6 4" />
+                    <text x="220" y="287" text-anchor="middle" font-size="11.5" font-weight="800" fill="#5b21b6">リンゴ酸を蓄積</text>
+                    <text x="580" y="287" text-anchor="middle" font-size="11.5" font-weight="800" fill="#5b21b6">リンゴ酸を放出</text>
 
                     <!-- ⑤ 液胞（液胞の中央に配置） -->
                     <foreignObject x="330" y="263" width="140" height="38">
@@ -2345,7 +2345,7 @@
                         </div>
                     </foreignObject>
 
-                    <!-- ③ PGA（C3） -->
+                    <!-- ③ PGA（ホスホグリセリン酸・C3） -->
                     <foreignObject x="320" y="62" width="168" height="44">
                         <div xmlns="http://www.w3.org/1999/xhtml">
                             <button class="blank-node w-full px-2 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white border-2 border-dashed border-emerald-600 text-emerald-900 shadow-sm whitespace-nowrap" data-track="cam" data-stage="calvin" data-idx="2">③</button>
@@ -2357,7 +2357,7 @@
                     <text x="676" y="176" text-anchor="start" font-size="11" font-weight="800" fill="#0369a1">ATP・NADPH</text>
                     <text x="676" y="192" text-anchor="start" font-size="11" font-weight="800" fill="#0369a1">で還元</text>
 
-                    <!-- ④ GAP（C3） -->
+                    <!-- ④ GAP（グリセルアルデヒド3-リン酸・C3） -->
                     <foreignObject x="580" y="274" width="168" height="44">
                         <div xmlns="http://www.w3.org/1999/xhtml">
                             <button class="blank-node w-full px-2 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white border-2 border-dashed border-sky-600 text-sky-900 shadow-sm whitespace-nowrap" data-track="cam" data-stage="calvin" data-idx="3">④</button>
@@ -2391,981 +2391,874 @@
         </section>
     </main>
 
-    <!-- ==================== 共通 4択クイズモーダル ==================== -->
-    <div id="quiz-modal" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
-        <div class="modal-card bg-white rounded-2xl shadow-2xl border border-slate-200 max-w-lg w-full p-5 sm:p-6 space-y-4">
-            <div class="flex items-start justify-between gap-3">
+    <!-- ==================== 共通 4択・解説モーダル ==================== -->
+    <div id="quiz-modal" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4" role="dialog" aria-modal="true">
+        <div class="modal-card bg-white rounded-2xl max-w-md w-full shadow-2xl border border-slate-200 overflow-hidden">
+            <div class="bg-slate-800 text-white px-5 py-3.5 flex items-center justify-between">
                 <div>
-                    <span id="modal-tag" class="inline-block text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-blue-100 text-blue-800 mb-1">問</span>
-                    <h3 id="modal-question" class="text-base sm:text-lg font-extrabold text-slate-900 leading-snug">問題文</h3>
+                    <span id="modal-stage-tag" class="text-xs font-bold text-slate-300">ステージ</span>
+                    <h3 id="modal-q-title" class="text-base font-extrabold">問題</h3>
                 </div>
-                <button id="modal-close" type="button" class="text-slate-400 hover:text-slate-700 text-xl font-bold px-2 leading-none" aria-label="閉じる">×</button>
+                <button id="modal-close-btn" type="button" class="text-slate-300 hover:text-white text-xl leading-none px-2 py-1" aria-label="閉じる">×</button>
             </div>
-            <div id="modal-options" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
-            <div id="modal-feedback" class="hidden rounded-xl p-3.5 text-sm font-semibold leading-relaxed"></div>
-            <div id="modal-actions" class="hidden flex justify-end">
-                <button id="modal-continue" type="button" class="px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-bold shadow transition-colors">OK</button>
+            <div class="p-5 space-y-4">
+                <p id="modal-q-prompt" class="text-sm sm:text-base font-bold text-slate-800 leading-relaxed">問い</p>
+                <div id="modal-choices" class="grid grid-cols-1 gap-2.5"></div>
+                <div id="modal-feedback" class="hidden rounded-xl p-3.5 text-xs sm:text-sm font-bold leading-relaxed"></div>
+                <div class="flex justify-end">
+                    <button id="modal-continue-btn" type="button" class="hidden px-4 py-2 rounded-lg bg-slate-800 hover:bg-slate-900 text-white text-xs sm:text-sm font-bold">
+                        OK（図へ戻る）
+                    </button>
+                </div>
             </div>
         </div>
     </div>
 
-    <!-- ==================== 共通 解説モーダル ==================== -->
-    <div id="explain-modal" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
-        <div class="modal-card bg-white rounded-2xl shadow-2xl border border-slate-200 max-w-lg w-full p-5 sm:p-6 space-y-4">
-            <div class="flex items-start justify-between gap-3">
-                <div>
-                    <span id="explain-tag" class="inline-block text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-sky-100 text-sky-800 mb-1">解説</span>
-                    <h3 id="explain-answer" class="text-lg sm:text-xl font-extrabold text-slate-900 leading-snug">用語</h3>
-                </div>
-                <button id="explain-close" type="button" class="text-slate-400 hover:text-slate-700 text-xl font-bold px-2 leading-none" aria-label="閉じる">×</button>
-            </div>
-            <div class="bg-slate-50 border border-slate-200 rounded-xl p-3.5">
-                <div class="text-xs font-bold text-slate-500 mb-1">対応する問い</div>
-                <div id="explain-question" class="text-sm font-semibold text-slate-800 leading-relaxed"></div>
-            </div>
-            <div class="bg-sky-50 border border-sky-200 rounded-xl p-4">
-                <div class="text-xs font-bold text-sky-700 mb-1">ポイント解説</div>
-                <p id="explain-text" class="text-sm text-sky-950 font-medium leading-relaxed"></p>
-            </div>
-            <div class="flex justify-end">
-                <button id="explain-ok" type="button" class="px-5 py-2.5 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-sm font-bold shadow transition-colors">閉じる</button>
-            </div>
+    <!-- ==================== 共通 案内トーストモーダル ==================== -->
+    <div id="info-modal" class="hidden fixed inset-0 z-50 bg-slate-900/40 backdrop-blur-xs flex items-center justify-center p-4" role="dialog" aria-modal="true">
+        <div class="modal-card bg-white rounded-2xl max-w-sm w-full shadow-xl border border-slate-200 p-5 text-center space-y-4">
+            <div id="info-modal-title" class="text-base font-extrabold text-slate-900">案内</div>
+            <p id="info-modal-body" class="text-sm text-slate-600 leading-relaxed"></p>
+            <button id="info-modal-ok" type="button" class="w-full py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-bold transition-colors">
+                わかった
+            </button>
         </div>
     </div>
-
-    <!-- ==================== トーストメッセージ ==================== -->
-    <div id="toast-msg" class="hidden fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-2.5 rounded-full bg-slate-900 text-white text-xs sm:text-sm font-bold shadow-lg whitespace-nowrap"></div>
 
     <script>
-        /* =========================================================
-         * 1. 問題・解説データ（5トラック完全保持）
-         * ========================================================= */
-        const questions = {
+        /* ==================== 1. 全5コースの問題・解説データ定義 ==================== */
+        const ALL_QUIZ_DATA = {
+            /* ---------- 呼吸 ---------- */
             resp: {
                 glycolysis: [
-                    { label: '①', q: 'グルコースを分解し始める初期段階で消費するエネルギーは？', options: ['2ATP', '4ATP', '1ATP', '2NADH'], answer: '2ATP', short: '2ATP 消費', explain: '解糖系の前半ではグルコースをリン酸化して活性化するために 2ATP を消費します。' },
-                    { label: '②', q: 'C6の糖が2つに分解されてできるC3の中間物質は？', options: ['グリセルアルデヒドリン酸', 'ピルビン酸', 'クエン酸', 'アセチルCoA'], answer: 'グリセルアルデヒドリン酸', short: 'グリセルアルデヒドリン酸', explain: 'フルクトース1,6-ビスリン酸（C6）が2分子のグリセルアルデヒドリン酸（C3）に開裂します。' },
-                    { label: '③', q: '解糖系の後半で脱水素反応により生成される還元型補酵素は？', options: ['2NADH', '2FADH₂', '4NADH', '2NADPH'], answer: '2NADH', short: '2NADH 生成', explain: 'グリセルアルデヒドリン酸の酸化に伴って NAD⁺ が還元され，2NADH が生じます。' },
-                    { label: '④', q: '解糖系の後半で合成されるATPの総数は？', options: ['4ATP', '2ATP', '6ATP', '34ATP'], answer: '4ATP', short: '4ATP 生成', explain: '後半の基質レベルのリン酸化で 4ATP 作られます（消費分2ATPを引くと正味2ATP）。' },
-                    { label: '⑤', q: '解糖系の最終産物（C3化合物×2分子）は？', options: ['ピルビン酸', '乳酸', 'アセチルCoA', 'オキサロ酢酸'], answer: 'ピルビン酸', short: 'ピルビン酸', explain: 'グルコース1分子は最終的に2分子のピルビン酸（C3）になり，ミトコンドリアへ運ばれます。' }
+                    { mark: "①", tag: "解糖系（細胞質基質）", prompt: "グルコースを活性化して分解を始めるために消費するエネルギー（ATP分子数）は？", label: "2ATP 消費", display: "2ATP 消費", choices: ["2ATP 消費", "4ATP 消費", "2NADH 消費", "2CO₂ 消費"], answer: "2ATP 消費", explain: "解糖系の前半では，グルコース1分子あたり2分子のATPが消費されます。" },
+                    { mark: "②", tag: "解糖系（細胞質基質）", prompt: "グルコース（C6）が2つに開裂してできる炭素数3の物質は？", label: "グリセルアルデヒド3-リン酸", display: "GAP (C3×2)", choices: ["グリセルアルデヒド3-リン酸", "アセチルCoA", "クエン酸", "オキサロ酢酸"], answer: "グリセルアルデヒド3-リン酸", explain: "グルコースはリン酸化されたあと開裂し，2分子のグリセルアルデヒド3-リン酸（C3）になります。" },
+                    { mark: "③", tag: "解糖系（細胞質基質）", prompt: "後半の脱水素反応で，NAD⁺が還元されてできる物質と分子数は？（グルコース1分子あたり）", label: "2NADH", display: "2NADH", choices: ["2NADH", "2FADH₂", "4NADH", "2CO₂"], answer: "2NADH", explain: "グリセルアルデヒド3-リン酸1分子につき1NADH，計2分子のNADHが生成されます。" },
+                    { mark: "④", tag: "解糖系（細胞質基質）", prompt: "解糖系の後半で生成されるATPの総数は？（正味2ATPの元になる総生成数）", label: "4ATP 生成", display: "4ATP 生成", choices: ["4ATP 生成", "2ATP 生成", "6ATP 生成", "34ATP 生成"], answer: "4ATP 生成", explain: "前半で2ATP消費し，後半で4ATP生成するため，解糖系の収支は正味2ATPになります。" },
+                    { mark: "⑤", tag: "解糖系（細胞質基質）", prompt: "解糖系の最終産物である炭素数3（C3）の物質は？", label: "ピルビン酸", display: "ピルビン酸", choices: ["ピルビン酸", "クエン酸", "アセチルCoA", "乳酸"], answer: "ピルビン酸", explain: "グルコース1分子から2分子のピルビン酸（C3）が生じ，ミトコンドリアへ運ばれます。" }
                 ],
                 tca: [
-                    { label: '①', q: 'ピルビン酸がアセチルCoAになる際に放出される気体は？', options: ['CO₂', 'O₂', 'H₂O', 'H₂'], answer: 'CO₂', short: 'CO₂', explain: 'ピルビン酸（C3）の脱炭酸反応により CO₂ が1分子放出されます。' },
-                    { label: '②', q: 'ピルビン酸の酸化に伴って生成される還元型補酵素は？', options: ['NADH', 'FADH₂', 'ATP', 'NADPH'], answer: 'NADH', short: 'NADH', explain: '脱水素反応により NAD⁺ が NADH に還元されます。' },
-                    { label: '③', q: 'ピルビン酸からできるC2化合物（補酵素Aが結合した物質）は？', options: ['アセチルCoA', 'クエン酸', 'コハク酸', 'リンゴ酸'], answer: 'アセチルCoA', short: 'アセチルCoA', explain: 'アセチルCoA（C2）となってクエン酸回路に入ります。' },
-                    { label: '④', q: 'アセチルCoA（C2）を受け取ってクエン酸（C6）を作るC4物質は？', options: ['オキサロ酢酸', 'リンゴ酸', 'フマル酸', 'コハク酸'], answer: 'オキサロ酢酸', short: 'オキサロ酢酸', explain: '回路の出発点であり最終再生産物でもある C4 化合物です。' },
-                    { label: '⑤', q: 'オキサロ酢酸（C4）とアセチルCoA（C2）が結合してできるC6物質は？', options: ['クエン酸', 'α-ケトグルタル酸', 'ピルビン酸', 'グルコース'], answer: 'クエン酸', short: 'クエン酸', explain: '回路の名前の由来となった C6 化合物です。' },
-                    { label: '⑥', q: 'クエン酸（C6）からα-ケトグルタル酸（C5）へ変化する際に放出される気体は？', options: ['CO₂', 'O₂', 'N₂', 'H₂O'], answer: 'CO₂', short: 'CO₂', explain: '脱炭酸により炭素数が6から5へ減少します。' },
-                    { label: '⑦', q: 'クエン酸（C6）からα-ケトグルタル酸（C5）への反応で生成する補酵素は？', options: ['NADH', 'FADH₂', 'ADP', 'ATP'], answer: 'NADH', short: 'NADH', explain: '脱水素反応で NADH が1分子生成されます。' },
-                    { label: '⑧', q: 'クエン酸（C6）が脱炭酸されてできるC5物質は？', options: ['α-ケトグルタル酸', 'コハク酸', 'フマル酸', 'リンゴ酸'], answer: 'α-ケトグルタル酸', short: 'α-ケトグルタル酸', explain: '回路中で唯一の C5 中間体です。' },
-                    { label: '⑨', q: 'α-ケトグルタル酸（C5）からコハク酸（C4）への反応で放出される気体は？', options: ['CO₂', 'O₂', 'CH₄', 'H₂O'], answer: 'CO₂', short: 'CO₂', explain: '2回目の脱炭酸で炭素数が5から4へ減ります。' },
-                    { label: '⑩', q: 'α-ケトグルタル酸（C5）からコハク酸（C4）への反応で生成する還元型補酵素は？', options: ['NADH', 'FADH₂', 'NADPH', 'O₂'], answer: 'NADH', short: 'NADH', explain: '脱水素反応で NADH が1分子生成されます。' },
-                    { label: '⑪', q: 'α-ケトグルタル酸（C5）からコハク酸（C4）への反応で直接合成されるエネルギー物質は？', options: ['ATP', 'NADH', 'FADH₂', 'CO₂'], answer: 'ATP', short: 'ATP', explain: '基質レベルのリン酸化により1分子の ATP（GTP相当）が直接合成されます。' },
-                    { label: '⑫', q: 'α-ケトグルタル酸（C5）が脱炭酸されてできるC4物質は？', options: ['コハク酸', 'クエン酸', 'アセチルCoA', 'ピルビン酸'], answer: 'コハク酸', short: 'コハク酸', explain: '回路の後半はすべて C4 化合物が順に変化していきます。' },
-                    { label: '⑬', q: 'コハク酸（C4）がフマル酸（C4）に酸化される際に生成する補酵素は？', options: ['FADH₂', 'NADH', 'ATP', 'CO₂'], answer: 'FADH₂', short: 'FADH₂', explain: 'FAD が電子と水素を受け取って FADH₂ に還元されます。' },
-                    { label: '⑭', q: 'コハク酸の次の中間体であるC4物質は？', options: ['フマル酸', 'オキサロ酢酸', 'α-ケトグルタル酸', 'クエン酸'], answer: 'フマル酸', short: 'フマル酸', explain: 'コハク酸が脱水素されてフマル酸（C4）になります。' },
-                    { label: '⑮', q: 'フマル酸（C4）に水が付加してできるC4物質は？', options: ['リンゴ酸', 'コハク酸', 'クエン酸', 'ピルビン酸'], answer: 'リンゴ酸', short: 'リンゴ酸', explain: 'フマル酸が水和されてリンゴ酸（C4）になります。' },
-                    { label: '⑯', q: 'リンゴ酸（C4）がオキサロ酢酸（C4）に戻る際に生成する補酵素は？', options: ['NADH', 'FADH₂', 'ATP', 'O₂'], answer: 'NADH', short: 'NADH', explain: '最後の脱水素反応で NADH が生成され，オキサロ酢酸が再生します。' }
+                    { mark: "①", tag: "ピルビン酸酸化", prompt: "ピルビン酸(C3)がC2の物質になる際，脱炭酸で放出される気体は？", label: "CO₂", display: "CO₂ 放出", choices: ["CO₂", "O₂", "H₂O", "N₂"], answer: "CO₂", explain: "ピルビン酸1分子あたり1分子のCO₂が脱炭酸により放出されます。" },
+                    { mark: "②", tag: "ピルビン酸酸化", prompt: "ピルビン酸が酸化される際，NAD⁺が還元されて生じる補酵素は？", label: "NADH", display: "NADH", choices: ["NADH", "FADH₂", "ATP", "FAD"], answer: "NADH", explain: "脱水素反応によりNAD⁺がNADHに還元されます。" },
+                    { mark: "③", tag: "ピルビン酸酸化", prompt: "ピルビン酸から生成され，クエン酸回路に入る炭素数2（C2）の物質は？", label: "アセチルCoA", display: "アセチルCoA", choices: ["アセチルCoA", "クエン酸", "コハク酸", "オキサロ酢酸"], answer: "アセチルCoA", explain: "CoAと結合してアセチルCoA（C2）となり，クエン酸回路に供給されます。" },
+                    { mark: "④", tag: "クエン酸回路", prompt: "アセチルCoA（C2）と結合してクエン酸（C6）をつくる炭素数4（C4）の物質は？", label: "オキサロ酢酸", display: "オキサロ酢酸", choices: ["オキサロ酢酸", "リンゴ酸", "フマル酸", "コハク酸"], answer: "オキサロ酢酸", explain: "回路の出発点であり終着点でもあるオキサロ酢酸（C4）がC2と結合します。" },
+                    { mark: "⑤", tag: "クエン酸回路", prompt: "アセチルCoA（C2）とオキサロ酢酸（C4）の結合でできるC6の物質は？", label: "クエン酸", display: "クエン酸", choices: ["クエン酸", "α-ケトグルタル酸", "ピルビン酸", "グルコース"], answer: "クエン酸", explain: "クエン酸（C6）の生成から始まるため「クエン酸回路」と呼ばれます。" },
+                    { mark: "⑥", tag: "クエン酸回路", prompt: "クエン酸（C6）からα-ケトグルタル酸（C5）になるときに放出される気体は？", label: "CO₂", display: "CO₂ 放出", choices: ["CO₂", "O₂", "H₂O", "H₂"], answer: "CO₂", explain: "炭素数が6→5に減る脱炭酸反応でCO₂が1分子放出されます。" },
+                    { mark: "⑦", tag: "クエン酸回路", prompt: "クエン酸（C6）からα-ケトグルタル酸（C5）になる際，生成される補酵素は？", label: "NADH", display: "NADH", choices: ["NADH", "FADH₂", "ATP", "CoA"], answer: "NADH", explain: "脱水素反応によりNADHが生成されます。" },
+                    { mark: "⑧", tag: "クエン酸回路", prompt: "クエン酸（C6）から脱炭酸・脱水素を経てできる炭素数5（C5）の物質は？", label: "α-ケトグルタル酸", display: "α-ケトグルタル酸", choices: ["α-ケトグルタル酸", "コハク酸", "フマル酸", "リンゴ酸"], answer: "α-ケトグルタル酸", explain: "炭素数5の中間体はα-ケトグルタル酸（2-オキソグルタル酸）です。" },
+                    { mark: "⑨", tag: "クエン酸回路", prompt: "α-ケトグルタル酸（C5）からコハク酸（C4）になるとき放出される気体は？", label: "CO₂", display: "CO₂ 放出", choices: ["CO₂", "O₂", "H₂O", "CH₄"], answer: "CO₂", explain: "炭素数が5→4に減る脱炭酸反応で再びCO₂が放出されます。" },
+                    { mark: "⑩", tag: "クエン酸回路", prompt: "α-ケトグルタル酸（C5）からコハク酸（C4）になる際，生成される補酵素は？", label: "NADH", display: "NADH", choices: ["NADH", "FADH₂", "FAD", "NAD⁺"], answer: "NADH", explain: "ここでも脱水素反応によりNADHが生成されます。" },
+                    { mark: "⑪", tag: "クエン酸回路", prompt: "α-ケトグルタル酸（C5）からコハク酸（C4）になる際，回路1回転あたり1分子直接合成される物質は？", label: "ATP", display: "ATP", choices: ["ATP", "FADH₂", "O₂", "H₂O"], answer: "ATP", explain: "基質レベルのリン酸化によりATP（またはGTP）が1分子生成されます。" },
+                    { mark: "⑫", tag: "クエン酸回路", prompt: "α-ケトグルタル酸（C5）から脱炭酸・ATP生成を経てできるC4の物質は？", label: "コハク酸", display: "コハク酸", choices: ["コハク酸", "フマル酸", "リンゴ酸", "オキサロ酢酸"], answer: "コハク酸", explain: "C5からCO₂が1つ外れてコハク酸（C4）になります。" },
+                    { mark: "⑬", tag: "クエン酸回路", prompt: "コハク酸（C4）からフマル酸（C4）になる際，FADが還元されて生じる補酵素は？", label: "FADH₂", display: "FADH₂", choices: ["FADH₂", "NADH", "ATP", "CO₂"], answer: "FADH₂", explain: "コハク酸→フマル酸の脱水素反応では，NAD⁺ではなくFADが水素を受け取りFADH₂になります。" },
+                    { mark: "⑭", tag: "クエン酸回路", prompt: "コハク酸（C4）の酸化（脱水素）で生じるC4の物質は？", label: "フマル酸", display: "フマル酸", choices: ["フマル酸", "リンゴ酸", "クエン酸", "オキサロ酢酸"], answer: "フマル酸", explain: "コハク酸が脱水素されてフマル酸（C4）になります。" },
+                    { mark: "⑮", tag: "クエン酸回路", prompt: "フマル酸（C4）に水（H₂O）が付加してできるC4の物質は？", label: "リンゴ酸", display: "リンゴ酸", choices: ["リンゴ酸", "コハク酸", "ピルビン酸", "アセチルCoA"], answer: "リンゴ酸", explain: "水和反応によってフマル酸がリンゴ酸（C4）になります。" },
+                    { mark: "⑯", tag: "クエン酸回路", prompt: "リンゴ酸（C4）がオキサロ酢酸（C4）に戻る際，生成される還元型補酵素は？", label: "NADH", display: "NADH", choices: ["NADH", "FADH₂", "ATP", "CO₂"], answer: "NADH", explain: "最後の脱水素反応でNADHが生じ，再びオキサロ酢酸が再生されます。" }
                 ],
                 etc: [
-                    { label: '①', q: '複合体Iに電子(e⁻)とH⁺を渡し，NAD⁺に戻る物質は？', options: ['NADH', 'FADH₂', 'ATP', 'O₂'], answer: 'NADH', short: 'NADH', explain: '解糖系とクエン酸回路で生じた NADH が複合体Iで酸化されます。' },
-                    { label: '②', q: '複合体IIに電子(e⁻)を渡し，FADに戻る物質は？', options: ['FADH₂', 'NADH', 'H₂O', 'CO₂'], answer: 'FADH₂', short: 'FADH₂', explain: 'FADH₂ は複合体IIから電子を渡すため，汲み出す H⁺ が NADH より少なくなります。' },
-                    { label: '③', q: '電子伝達のエネルギーを使ってH⁺が能動輸送され，高濃度にたまる場所は？', options: ['膜間腔', 'マトリックス', '細胞質基質', '葉緑体ストロマ'], answer: '膜間腔', short: '膜間腔（H⁺高濃度）', explain: '内膜を挟んで外膜との間にある「膜間腔」に H⁺ がたまり，濃度勾配が形成されます。' },
-                    { label: '④', q: 'H⁺が濃度勾配に従って戻るときにATPを合成する酵素は？', options: ['ATP合成酵素', 'アミラーゼ', 'DNAポリメラーゼ', 'ルビスコ'], answer: 'ATP合成酵素', short: 'ATP合成酵素', explain: 'H⁺の通過エネルギーで回転し，ADPとリン酸から大量の ATP を合成します。' },
-                    { label: '⑤', q: '電子伝達系の最後で電子(e⁻)とH⁺を受け取る物質（最終受容体）は？', options: ['O₂', 'CO₂', 'N₂', 'H₂O'], answer: 'O₂', short: 'O₂', explain: '酸素（O₂）が最終電子受容体として電子と H⁺ を受け取ります。' },
-                    { label: '⑥', q: '電子・H⁺・O₂が結合して最終的に生成される物質は？', options: ['H₂O', 'CO₂', 'ATP', 'グルコース'], answer: 'H₂O', short: 'H₂O', explain: '1/2 O₂ + 2H⁺ + 2e⁻ → H₂O の反応により水ができます。' },
-                    { label: '⑦', q: '呼吸全体（グルコース1分子あたり）で合成される最大ATP数は？', options: ['38 ATP', '2 ATP', '4 ATP', '18 ATP'], answer: '38 ATP', short: '計38 ATP（約34ATP）', explain: '解糖系2＋クエン酸回路2＋電子伝達系最大約34＝最大約38 ATPです。' }
+                    { mark: "①", tag: "電子伝達系（内膜）", prompt: "複合体 I に電子（e⁻）と水素イオン（H⁺）を渡す還元型補酵素は？", label: "NADH", display: "NADH", choices: ["NADH", "FADH₂", "O₂", "ATP"], answer: "NADH", explain: "NADHは複合体 I で酸化されてNAD⁺となり，電子伝達系に電子を供給します。" },
+                    { mark: "②", tag: "電子伝達系（内膜）", prompt: "複合体 II に電子（e⁻）を渡す還元型補酵素は？", label: "FADH₂", display: "FADH₂", choices: ["FADH₂", "NADH", "NAD⁺", "ADP"], answer: "FADH₂", explain: "FADH₂は複合体 II から電子を受け渡し，FADに戻ります。" },
+                    { mark: "③", tag: "電子伝達系（内膜）", prompt: "複合体 I・III・IV によってH⁺がくみ出され，高濃度になる場所は？", label: "膜間腔", display: "膜間腔", choices: ["膜間腔", "細胞質基質", "ミトコンドリア基質", "核膜孔"], answer: "膜間腔", explain: "H⁺はミトコンドリアの内膜と外膜の間である「膜間腔」にくみ出され，濃度勾配が形成されます。" },
+                    { mark: "④", tag: "酸化的リン酸化", prompt: "H⁺が濃度勾配に従って膜間腔から基質へ戻る際にATPを合成する酵素は？", label: "ATP合成酵素", display: "ATP合成酵素", choices: ["ATP合成酵素", "DNAポリメラーゼ", "リパーゼ", "ペプシン"], answer: "ATP合成酵素", explain: "H⁺の流れ（電気化学的勾配）を駆動力としてADP+PiからATPを大量合成します。" },
+                    { mark: "⑤", tag: "電子伝達系（内膜）", prompt: "複合体 IV の最後で電子（e⁻）とH⁺を受け取る最終電子受容体は？", label: "O₂（酸素）", display: "O₂（酸素）", choices: ["O₂（酸素）", "CO₂", "H₂O", "N₂"], answer: "O₂（酸素）", explain: "電子とH⁺が酸素（O₂）と結合して水が生成されます。酸素がないと電子伝達系は停止します。" },
+                    { mark: "⑥", tag: "電子伝達系（内膜）", prompt: "電子・H⁺・酸素（O₂）が反応して最後に生成される物質は？", label: "H₂O（水）", display: "H₂O（水）", choices: ["H₂O（水）", "CO₂", "ピルビン酸", "グルコース"], answer: "H₂O（水）", explain: "1/2 O₂ + 2H⁺ + 2e⁻ → H₂O の反応で水が生成されます。" },
+                    { mark: "⑦", tag: "細胞呼吸の総収支", prompt: "グルコース1分子の好気呼吸全体で合成されるATPの最大合計数は？", label: "最大38 ATP", display: "最大38 ATP", choices: ["最大38 ATP", "2 ATP", "4 ATP", "12 ATP"], answer: "最大38 ATP", explain: "解糖系(2)＋クエン酸回路(2)＋電子伝達系(最大34)＝最大38ATPが合成されます（教科書により約32ATP）。" }
                 ]
             },
+
+            /* ---------- 光合成 ---------- */
             photo: {
                 thylakoid: [
-                    { label: '①', q: '光エネルギーを吸収し，水の分解から電子を受け取って励起させる最初の光化学系は？', options: ['光化学系II', '光化学系I', 'ATP合成酵素', 'シトクロム複合体'], answer: '光化学系II', short: '光化学系II', explain: '名前はIIですが反応はここからスタートします。光エネルギーで水を分解し，電子をPQへ渡します。' },
-                    { label: '②', q: '光化学系IIに電子を供給するために分解される物質は？', options: ['H₂O', 'CO₂', 'O₂', 'NADPH'], answer: 'H₂O', short: 'H₂O（水）', explain: '2H₂O → O₂ + 4H⁺ + 4e⁻ と分解され，光合成で発生する酸素の原料になります。' },
-                    { label: '③', q: '水の分解によって大気中へ放出される気体は？', options: ['O₂', 'CO₂', 'N₂', 'H₂'], answer: 'O₂', short: 'O₂（酸素）', explain: '水の光分解によって生じる副産物で，気孔から大気中へ放出されます。' },
-                    { label: '④', q: 'PQから電子を受け取り，H⁺をチラコイド内腔へ汲み出す膜タンパク質複合体は？', options: ['シトクロムb6f複合体', 'ルビスコ', '光化学系I', 'ATP合成酵素'], answer: 'シトクロムb6f複合体', short: 'シトクロムb6f複合体', explain: '電子伝達のエネルギーを使って，ストロマからチラコイド内腔へ H⁺ を能動輸送します。' },
-                    { label: '⑤', q: 'PCから電子を受け取り，再び光エネルギーで励起させる光化学系は？', options: ['光化学系I', '光化学系II', 'シトクロム複合体', 'NADP⁺還元酵素'], answer: '光化学系I', short: '光化学系I', explain: '再び光エネルギーを受け取って高エネルギー電子を生み出し，フェレドキシン(Fd)へ渡します。' },
-                    { label: '⑥', q: 'ストロマ側で電子とH⁺を受け取って最終的に生成される還元型補酵素は？', options: ['NADPH', 'NADH', 'FADH₂', 'ATP'], answer: 'NADPH', short: 'NADPH', explain: 'NADP⁺が電子とH⁺を受け取りNADPHになります。カルビン回路で炭素の還元に使われます。' },
-                    { label: '⑦', q: 'チラコイド内腔にたまったH⁺がストロマへ戻る勢いでATPを合成する酵素は？', options: ['ATP合成酵素', 'ルビスコ', 'アミラーゼ', 'カタラーゼ'], answer: 'ATP合成酵素', short: 'ATP合成酵素', explain: 'H⁺の濃度勾配（化学浸透圧）を利用して，ADPとリン酸から ATP を合成（光リン酸化）します。' }
+                    { mark: "①", tag: "チラコイド膜（光化学反応）", prompt: "最初に光エネルギーを受け取り，水の分解に伴って電子を励起する光化学系は？", label: "光化学系II", display: "光化学系II", choices: ["光化学系II", "光化学系I", "ATP合成酵素", "ルビスコ"], answer: "光化学系II", explain: "電子伝達系の最初にはたらくのは「光化学系II」です。ここでクロロフィルが光エネルギーを吸収し，電子を放出します。" },
+                    { mark: "②", tag: "チラコイド膜（光化学反応）", prompt: "光化学系IIで不足した電子（e⁻）を補うために分解される物質は？", label: "H₂O（水）", display: "H₂O（水）", choices: ["H₂O（水）", "CO₂", "O₂", "C₆H₁₂O₆"], answer: "H₂O（水）", explain: "光化学系IIの反応中心に電子を供給するため，水（H₂O）が分解されて電子（e⁻）・H⁺・O₂を生じます。" },
+                    { mark: "③", tag: "チラコイド膜（光化学反応）", prompt: "水の光分解によって発生し，葉緑体の外へ放出される気体は？", label: "O₂（酸素）", display: "O₂（酸素）", choices: ["O₂（酸素）", "CO₂", "H₂", "N₂"], answer: "O₂（酸素）", explain: "2H₂O → 4H⁺ + 4e⁻ + O₂ の反応で酸素（O₂）が発生します。" },
+                    { mark: "④", tag: "チラコイド膜（電子伝達系）", prompt: "PQから受け取った電子をPCへ渡しつつ，H⁺をチラコイド内腔へくみ上げる複合体は？", label: "シトクロムb6f複合体", display: "シトクロムb6f\n複合体", choices: ["シトクロムb6f複合体", "ATP合成酵素", "光化学系I", "ルビスコ"], answer: "シトクロムb6f複合体", explain: "電子がシトクロムb6f複合体を通過する際のエネルギーを使って，ストロマからチラコイド内腔へH⁺が能動輸送されます。" },
+                    { mark: "⑤", tag: "チラコイド膜（光化学反応）", prompt: "PCから受け取った電子を再び光エネルギーで励起し，Fdを経てNADP⁺還元へ渡すのは？", label: "光化学系I", display: "光化学系I", choices: ["光化学系I", "光化学系II", "シトクロムb6f複合体", "ATP合成酵素"], answer: "光化学系I", explain: "光化学系Iで再び光エネルギーを吸収して高エネルギー電子になり，フェレドキシン（Fd）へ渡されます。" },
+                    { mark: "⑥", tag: "チラコイド膜（光化学反応）", prompt: "電子伝達系の最後にNADP⁺が電子（e⁻）とH⁺を受け取って生成される物質は？", label: "NADPH", display: "NADPH", choices: ["NADPH", "NADH", "FADH₂", "ATP"], answer: "NADPH", explain: "NADP⁺ + 2e⁻ + H⁺ → NADPH となり，カルビン回路の還元反応で使われます。" },
+                    { mark: "⑦", tag: "チラコイド膜（光リン酸化）", prompt: "チラコイド内腔にたまったH⁺がストロマへ戻る勢いでADPとPiからATPを合成する酵素は？", label: "ATP合成酵素", display: "ATP合成酵素", choices: ["ATP合成酵素", "ルビスコ", "シトクロムb6f複合体", "カタラーゼ"], answer: "ATP合成酵素", explain: "H⁺の濃度勾配（電気化学的勾配）を利用して，ATP合成酵素がATPを合成します（光リン酸化）。" }
                 ],
                 calvin: [
-                    { label: '①', q: '大気から気孔を通じてストロマへ取り込まれる気体は？', options: ['CO₂', 'O₂', 'H₂O', 'N₂'], answer: 'CO₂', short: 'CO₂', explain: 'カルビン回路は二酸化炭素を固定し，有機物を合成する反応です。' },
-                    { label: '②', q: 'CO₂をRuBP（C5）に固定する酵素は？', options: ['ルビスコ（RuBisCO）', 'ATP合成酵素', 'ペプシン', 'DNAポリメラーゼ'], answer: 'ルビスコ（RuBisCO）', short: 'ルビスコ', explain: '地球上で最も多く存在するタンパク質といわれ，CO₂固定反応を触媒します。' },
-                    { label: '③', q: 'CO₂を受け取る5炭素化合物（C5）は？', options: ['RuBP', 'PGA', 'GAP', 'クエン酸'], answer: 'RuBP', short: 'RuBP（C5）', explain: 'リブロースビスリン酸。1分子のCO₂と結合して不安定なC6となり，すぐ2分子のPGAに分かれます。' },
-                    { label: '④', q: 'RuBPとCO₂が結合して最初にできる3炭素化合物（C3）は？', options: ['PGA', 'GAP', 'RuBP', 'ピルビン酸'], answer: 'PGA', short: 'PGA（C3）', explain: 'ホスホグリセリン酸。ATPとNADPHによる還元を受けてGAPになります。' },
-                    { label: '⑤', q: 'PGAからGAPへの還元反応でエネルギーを供給する物質は？', options: ['ATP', 'ADP', 'NADPH', 'CO₂'], answer: 'ATP', short: 'ATP', explain: 'チラコイド膜の光化学反応で作られた ATP がリン酸化エネルギーを提供します。' },
-                    { label: '⑥', q: 'PGAからGAPへの還元反応で水素（電子）を供給する補酵素は？', options: ['NADPH', 'NADH', 'FADH₂', 'ATP'], answer: 'NADPH', short: 'NADPH', explain: 'チラコイド膜で作られた NADPH が還元力を供給し，GAPの生成を助けます。' },
-                    { label: '⑦', q: 'PGAが還元されて生じる3炭素化合物（有機物合成の材料）は？', options: ['GAP', 'PGA', 'RuBP', 'オキサロ酢酸'], answer: 'GAP', short: 'GAP（C3）', explain: 'グリセルアルデヒドリン酸。一部がグルコースなどの有機物になり，残りはRuBP再生に使われます。' },
-                    { label: '⑧', q: 'GAP（C3）からRuBP（C5）を再生する際に消費する物質は？', options: ['ATP', 'NADPH', 'O₂', 'CO₂'], answer: 'ATP', short: 'ATP', explain: 'GAPから再びCO₂受容体のRuBPを作る過程でもATPが消費されます（1グルコースあたり計18ATP）。' }
+                    { mark: "①", tag: "カルビン回路（ストロマ）", prompt: "気孔から葉緑体のストロマに取り込まれ，有機物の材料となる気体は？", label: "CO₂（二酸化炭素）", display: "CO₂", choices: ["CO₂（二酸化炭素）", "O₂（酸素）", "N₂", "H₂"], answer: "CO₂（二酸化炭素）", explain: "カルビン回路は，取り込んだ二酸化炭素（CO₂）を有機物（C₆H₁₂O₆）へ固定する反応です。" },
+                    { mark: "②", tag: "カルビン回路（ストロマ）", prompt: "CO₂とRuBP（C5）を結合させて炭素固定を行う，地球上で最も豊富な酵素は？", label: "ルビスコ（RuBisCO）", display: "ルビスコ", choices: ["ルビスコ（RuBisCO）", "ATP合成酵素", "アミラーゼ", "リパーゼ"], answer: "ルビスコ（RuBisCO）", explain: "RuBPカルボキシラーゼ/オキシゲナーゼ（通称：ルビスコ）がCO₂固定反応を触媒します。" },
+                    { mark: "③", tag: "カルビン回路（ストロマ）", prompt: "CO₂（C1）と結合して最初のC3化合物（PGA）をつくるC5化合物は？", label: "RuBP（リブロースビスリン酸）", display: "RuBP (C5)", choices: ["RuBP（リブロースビスリン酸）", "PGA（ホスホグリセリン酸）", "GAP（グリセルアルデヒド3-リン酸）", "ピルビン酸"], answer: "RuBP（リブロースビスリン酸）", explain: "炭素数5のRuBP（リブロース1,5-ビスリン酸）にCO₂（C1）が結合してC6の中間体を経て2分子のPGA（C3）になります。" },
+                    { mark: "④", tag: "カルビン回路（ストロマ）", prompt: "CO₂固定によって最初に生じる安定な炭素数3（C3）の化合物は？", label: "PGA（ホスホグリセリン酸）", display: "PGA (C3)", choices: ["PGA（ホスホグリセリン酸）", "RuBP（リブロースビスリン酸）", "GAP（グリセルアルデヒド3-リン酸）", "クエン酸"], answer: "PGA（ホスホグリセリン酸）", explain: "PGA（ホスホグリセリン酸）はカルビン回路で最初にできる安定な炭素数3の物質です。" },
+                    { mark: "⑤", tag: "カルビン回路（ストロマ）", prompt: "PGAをGAPへ還元する段階で使われるエネルギー源（C₆H₁₂O₆ 1分子あたり12分子）は？", label: "12 ATP 消費", display: "12 ATP 消費", choices: ["12 ATP 消費", "6 ATP 消費", "12 NADPH 消費", "18 O₂ 消費"], answer: "12 ATP 消費", explain: "12分子のPGAを活性化する段階で，チラコイド膜で合成された12ATPが消費されます（再生段階の6ATPと合わせて計18ATP消費）。" },
+                    { mark: "⑥", tag: "カルビン回路（ストロマ）", prompt: "PGAをGAPへ還元する段階で使われる還元剤（C₆H₁₂O₆ 1分子あたり12分子）は？", label: "12 NADPH 消費", display: "12 NADPH 消費", choices: ["12 NADPH 消費", "12 ATP 消費", "6 CO₂ 消費", "6 H₂O 消費"], answer: "12 NADPH 消費", explain: "チラコイド膜でつくられた12NADPHが電子とH⁺を与え，PGAがGAPに還元されます。" },
+                    { mark: "⑦", tag: "カルビン回路（ストロマ）", prompt: "PGAがATPとNADPHを使って還元されてできる炭素数3（C3）の物質は？", label: "GAP（グリセルアルデヒド3-リン酸）", display: "GAP (C3)", choices: ["GAP（グリセルアルデヒド3-リン酸）", "RuBP（リブロースビスリン酸）", "PGA（ホスホグリセリン酸）", "アセチルCoA"], answer: "GAP（グリセルアルデヒド3-リン酸）", explain: "GAP（グリセルアルデヒド3-リン酸）のうち一部が有機物（グルコース等）合成に回り，残りはRuBPの再生に使われます。" },
+                    { mark: "⑧", tag: "カルビン回路（ストロマ）", prompt: "GAP（C3）からRuBP（C5）を再生する段階で使われるエネルギー源（C₆H₁₂O₆ 1分子あたり）は？", label: "6 ATP 消費", display: "6 ATP 消費", choices: ["6 ATP 消費", "12 ATP 消費", "6 NADPH 消費", "12 O₂ 消費"], answer: "6 ATP 消費", explain: "GAPからRuBPを再生する際に6ATPが消費されます。還元段階の12ATPと合わせて合計18ATPが消費されます。" }
                 ]
             },
+
+            /* ---------- 発酵 ---------- */
             ferm: {
                 alcohol: [
-                    { label: '①', q: 'アルコール発酵の解糖系で，グルコース1分子から正味何分子のATPが生成されるか？', options: ['2ATP', '4ATP', '38ATP', '0ATP'], answer: '2ATP', short: '2ATP', explain: '解糖系では前半で2ATP消費，後半で4ATP生成するため，差し引き正味 2ATP が得られます。' },
-                    { label: '②', q: 'アルコール発酵の解糖系で生成される還元型補酵素は？', options: ['2NADH', '2FADH₂', '2NADPH', '2ATP'], answer: '2NADH', short: '2NADH', explain: '解糖系の脱水素反応により，2分子の NAD⁺ が還元されて 2NADH が生成されます。' },
-                    { label: '③', q: '解糖系でグルコース1分子からできる2分子のC3化合物は？', options: ['ピルビン酸', 'アセトアルデヒド', 'エタノール', '乳酸'], answer: 'ピルビン酸', short: 'ピルビン酸', explain: 'アルコール発酵・乳酸発酵ともに，解糖系を経て2分子のピルビン酸（C3）ができます。' },
-                    { label: '④', q: 'ピルビン酸がアセトアルデヒドになる脱炭酸反応で放出される気体は？', options: ['2CO₂', '2O₂', '2H₂O', '2N₂'], answer: '2CO₂', short: '2CO₂', explain: 'ピルビン酸（C3）から炭素が1つ抜けて CO₂ が放出されます（グルコース1分子あたり 2CO₂）。' },
-                    { label: '⑤', q: 'ピルビン酸が脱炭酸されてできる2炭素化合物（C2）は？', options: ['アセトアルデヒド', 'エタノール', '乳酸', 'アセチルCoA'], answer: 'アセトアルデヒド', short: 'アセトアルデヒド', explain: 'ピルビン酸（C3）が脱炭酸されると，中間産物のアセトアルデヒド（C2）になります。' },
-                    { label: '⑥', q: 'アセトアルデヒドの還元に伴い，2NADHが酸化されて再生される補酵素は？', options: ['2NAD⁺', '2FAD', '2NADP⁺', '2ADP'], answer: '2NAD⁺', short: '2NAD⁺', explain: '発酵の最大の目的は，2NADH を 2NAD⁺ に戻して解糖系を止めずに ATP を作り続けることです。' },
-                    { label: '⑦', q: 'アセトアルデヒドが還元されて生じるアルコール発酵の最終産物は？', options: ['エタノール', '乳酸', 'アセチルCoA', 'クエン酸'], answer: 'エタノール', short: 'エタノール', explain: 'アセトアルデヒドが NADH によって還元され，2分子のエタノール（C₂H₅OH）が生じます。' }
+                    { mark: "①", tag: "アルコール発酵（解糖系）", prompt: "グルコース1分子が解糖系で分解される際，正味として生成されるATPは？", label: "正味 2ATP 生成", display: "正味 2ATP 生成", choices: ["正味 2ATP 生成", "正味 4ATP 生成", "正味 38ATP 生成", "ATPは生成されない"], answer: "正味 2ATP 生成", explain: "解糖系では前半で2ATP消費し，後半で4ATP生成するため，正味2ATPが得られます。" },
+                    { mark: "②", tag: "アルコール発酵（解糖系）", prompt: "解糖系の脱水素反応で，NAD⁺が還元されてできる物質は？（1グルコースあたり）", label: "2NADH 生成", display: "2NADH 生成", choices: ["2NADH 生成", "2FADH₂ 生成", "2CO₂ 生成", "2O₂ 生成"], answer: "2NADH 生成", explain: "脱水素反応により2分子のNAD⁺が2分子のNADHに還元されます。" },
+                    { mark: "③", tag: "アルコール発酵（解糖系）", prompt: "グルコース（C6）が解糖系で分解されて生じるC3の物質は？", label: "ピルビン酸", display: "ピルビン酸", choices: ["ピルビン酸", "アセトアルデヒド", "エタノール", "乳酸"], answer: "ピルビン酸", explain: "グルコース（C6）1分子から2分子のピルビン酸（C3）が生じます。" },
+                    { mark: "④", tag: "アルコール発酵（脱炭酸）", prompt: "ピルビン酸（C3）から脱炭酸によって放出される気体は？（1グルコースあたり）", label: "2CO₂ 放出", display: "2CO₂ 放出", choices: ["2CO₂ 放出", "2O₂ 放出", "2H₂O 放出", "2N₂ 放出"], answer: "2CO₂ 放出", explain: "ピルビン酸1分子あたり1分子のCO₂が抜け，全体で2CO₂が放出されます。" },
+                    { mark: "⑤", tag: "アルコール発酵（脱炭酸）", prompt: "ピルビン酸（C3）が脱炭酸されて生じるC2の中間物質は？", label: "アセトアルデヒド", display: "アセトアルデヒド", choices: ["アセトアルデヒド", "エタノール", "アセチルCoA", "クエン酸"], answer: "アセトアルデヒド", explain: "炭素数3のピルビン酸からCO₂が1分子抜けると，炭素数2のアセトアルデヒドになります。" },
+                    { mark: "⑥", tag: "アルコール発酵（還元）", prompt: "アセトアルデヒドの還元でNADHが酸化されて再生され，解糖系に戻る補酵素は？", label: "2NAD⁺", display: "2NAD⁺", choices: ["2NAD⁺", "2NADH", "2FAD", "2ATP"], answer: "2NAD⁺", explain: "NADHが電子とH⁺を渡してNAD⁺に戻ることで，解糖系が継続してATPをつくれます。" },
+                    { mark: "⑦", tag: "アルコール発酵（還元）", prompt: "アセトアルデヒドが還元されて生じる最終産物（C2）は？", label: "エタノール", display: "エタノール", choices: ["エタノール", "乳酸", "ピルビン酸", "グルコース"], answer: "エタノール", explain: "アセトアルデヒド（C2）がNADHによって還元され，エタノール（C2）になります。" }
                 ],
                 lactic: [
-                    { label: '①', q: '乳酸発酵の解糖系で，グルコース1分子から正味何分子のATPが生成されるか？', options: ['2ATP', '4ATP', '38ATP', '0ATP'], answer: '2ATP', short: '2ATP', explain: '乳酸発酵もエネルギーを得る反応は解糖系のみであり，正味 2ATP が生成されます。' },
-                    { label: '②', q: '乳酸発酵の解糖系で生成される還元型補酵素は？', options: ['2NADH', '2FADH₂', '2NADPH', '2ATP'], answer: '2NADH', short: '2NADH', explain: '解糖系の脱水素反応により，2分子の NAD⁺ が還元されて 2NADH が生成されます。' },
-                    { label: '③', q: '解糖系でグルコース1分子からできる2分子のC3化合物は？', options: ['ピルビン酸', 'アセトアルデヒド', '乳酸', 'エタノール'], answer: 'ピルビン酸', short: 'ピルビン酸', explain: '解糖系で生じたピルビン酸（C3）が，酸素不足の条件下では乳酸発酵へ進みます。' },
-                    { label: '④', q: 'ピルビン酸の還元に伴い，2NADHが酸化されて再生される補酵素は？', options: ['2NAD⁺', '2FAD', '2NADP⁺', '2ADP'], answer: '2NAD⁺', short: '2NAD⁺', explain: '2NADH がピルビン酸を還元して 2NAD⁺ に戻ることで，解糖系を継続できます。' },
-                    { label: '⑤', q: 'ピルビン酸が脱炭酸されずに直接還元されて生じる最終産物は？', options: ['乳酸', 'エタノール', 'アセトアルデヒド', 'オキサロ酢酸'], answer: '乳酸', short: '乳酸', explain: '乳酸発酵では CO₂ が発生せず，ピルビン酸（C3）が直接還元されて2分子の乳酸（C3）になります。' }
+                    { mark: "①", tag: "乳酸発酵（解糖系）", prompt: "グルコース1分子が解糖系で分解される際，正味として生成されるATPは？", label: "正味 2ATP 生成", display: "正味 2ATP 生成", choices: ["正味 2ATP 生成", "正味 4ATP 生成", "正味 38ATP 生成", "ATPは生成されない"], answer: "正味 2ATP 生成", explain: "乳酸発酵でもエネルギー（ATP）を生じるのは解糖系の正味2ATPのみです。" },
+                    { mark: "②", tag: "乳酸発酵（解糖系）", prompt: "解糖系の脱水素反応で，NAD⁺が還元されてできる物質は？（1グルコースあたり）", label: "2NADH 生成", display: "2NADH 生成", choices: ["2NADH 生成", "2FADH₂ 生成", "2CO₂ 生成", "2O₂ 生成"], answer: "2NADH 生成", explain: "解糖系の脱水素反応で2分子のNAD⁺が2分子のNADHに還元されます。" },
+                    { mark: "③", tag: "乳酸発酵（解糖系）", prompt: "グルコース（C6）が解糖系で分解されて生じるC3の物質は？", label: "ピルビン酸", display: "ピルビン酸", choices: ["ピルビン酸", "アセトアルデヒド", "乳酸", "エタノール"], answer: "ピルビン酸", explain: "解糖系によってグルコース1分子から2分子のピルビン酸（C3）が生じます。" },
+                    { mark: "④", tag: "乳酸発酵（還元）", prompt: "ピルビン酸の還元でNADHが酸化されて再生され，解糖系に戻る補酵素は？", label: "2NAD⁺", display: "2NAD⁺", choices: ["2NAD⁺", "2NADH", "2FAD", "2ATP"], answer: "2NAD⁺", explain: "NAD⁺が再生されることで，無酸素状態でも解糖系を回し続けることができます。" },
+                    { mark: "⑤", tag: "乳酸発酵（還元）", prompt: "ピルビン酸（C3）が脱炭酸を伴わずに直接還元されて生じる最終産物（C3）は？", label: "乳酸", display: "乳酸", choices: ["乳酸", "エタノール", "アセトアルデヒド", "クエン酸"], answer: "乳酸", explain: "乳酸発酵ではCO₂が発生しないため，炭素数3のまま乳酸（C3）になります。" }
                 ]
             },
+
+            /* ---------- C4植物 ---------- */
             c4: {
                 leaf: [
-                    { label: '①', q: '葉の裏側の表皮などにあり，外気からCO₂を取り込む隙間は？', options: ['気孔', '維管束', '道管', '師管'], answer: '気孔', short: '気孔', explain: '孔辺細胞に囲まれた気孔から CO₂ が葉の内部へ流入します。' },
-                    { label: '②', q: '外気から入ったCO₂を最初にC4化合物へ固定する（C4回路がはたらく）細胞は？', options: ['葉肉細胞', '維管束鞘細胞', '表皮細胞', '孔辺細胞'], answer: '葉肉細胞', short: '葉肉細胞', explain: '葉肉細胞では PEPカルボキシラーゼのはたらきで CO₂ が固定されます。' },
-                    { label: '③', q: '維管束の周囲を輪状に取り囲み，カルビン回路がはたらく細胞は？', options: ['維管束鞘細胞', '葉肉細胞', '柵状組織', '表皮細胞'], answer: '維管束鞘細胞', short: '維管束鞘細胞', explain: 'C4植物特有のクランツ構造を形成し，ここで高濃度の CO₂ を使って有機物を合成します。' },
-                    { label: '④', q: '維管束鞘細胞の中心にあり，水や合成された有機物を運ぶ組織は？', options: ['維管束', '気孔', '葉緑体', '細胞壁'], answer: '維管束', short: '維管束', explain: '道管と師管からなる維管束を中心に，維管束鞘細胞と葉肉細胞が層状に並びます。' },
-                    { label: '⑤', q: '葉肉細胞から維管束鞘細胞へ運ばれるC4化合物（炭素運搬体）の代表例は？', options: ['リンゴ酸', 'ピルビン酸', 'RuBP', 'PGA'], answer: 'リンゴ酸', short: 'リンゴ酸（C4）', explain: 'オキサロ酢酸が還元されたリンゴ酸が維管束鞘細胞へ移動し，CO₂ を放出します。' }
+                    { mark: "①", tag: "C4植物の葉の断面", prompt: "表皮にあり，CO₂の出入りや蒸散を行う孔（すきま）は？", label: "気孔", display: "気孔", choices: ["気孔", "維管束", "葉緑体", "道管"], answer: "気孔", explain: "表皮の孔辺細胞に囲まれたすきまが気孔で，外気からCO₂を取り込みます。" },
+                    { mark: "②", tag: "C4植物の葉の断面", prompt: "気孔に近く，C4回路によって最初にCO₂を固定する細胞は？", label: "葉肉細胞", display: "葉肉細胞", choices: ["葉肉細胞", "維管束鞘細胞", "表皮細胞", "孔辺細胞"], answer: "葉肉細胞", explain: "C4植物の葉肉細胞にはPEPカルボキシラーゼが存在し，CO₂をオキサロ酢酸（C4）として固定します。" },
+                    { mark: "③", tag: "C4植物の葉の断面", prompt: "維管束をリング状に取り囲み，カルビン回路がはたらく細胞は？", label: "維管束鞘細胞", display: "維管束鞘細胞", choices: ["維管束鞘細胞", "葉肉細胞", "表皮細胞", "篩管"], answer: "維管束鞘細胞", explain: "維管束鞘細胞は発達した葉緑体をもち，ここでCO₂を濃縮してカルビン回路を進めます（クランツ構造）。" },
+                    { mark: "④", tag: "C4植物の葉の断面", prompt: "維管束鞘細胞に囲まれ，水や合成された有機物を運ぶ組織は？", label: "維管束", display: "維管束", choices: ["維管束", "気孔", "細胞壁", "表皮"], answer: "維管束", explain: "維管束（道管・師管）の周囲を維管束鞘細胞が囲むのがC4植物の特徴です。" },
+                    { mark: "⑤", tag: "C4植物の葉の断面", prompt: "葉肉細胞から維管束鞘細胞へ移動してCO₂を運ぶC4化合物は？", label: "リンゴ酸", display: "リンゴ酸", choices: ["リンゴ酸", "ピルビン酸", "RuBP", "GAP"], answer: "リンゴ酸", explain: "葉肉細胞で生じたオキサロ酢酸がリンゴ酸（C4）に還元され，維管束鞘細胞へ運ばれてCO₂を放出します。" }
                 ],
                 c4: [
-                    { label: '①', q: '気孔から葉肉細胞に流入し，PEPに結合して固定される気体は？', options: ['二酸化炭素（CO₂）', '酸素（O₂）', '窒素（N₂）', '水素（H₂）'], answer: '二酸化炭素（CO₂）', short: '二酸化炭素（CO₂）', explain: '左側から流入する CO₂ は，PEPカルボキシラーゼのはたらきで PEP に固定されます。' },
-                    { label: '②', q: 'C4回路でCO₂を受け取る3炭素化合物（C3）は？', options: ['PEP（ホスホエノールピルビン酸）', 'ピルビン酸', 'RuBP', 'PGA'], answer: 'PEP（ホスホエノールピルビン酸）', short: 'PEP（C3）', explain: 'ホスホエノールピルビン酸（C3）。CO₂ を受け取ってオキサロ酢酸（C4）になります。' },
-                    { label: '③', q: 'PEPとCO₂が結合して最初に生成される4炭素化合物（C4）は？', options: ['オキサロ酢酸', 'リンゴ酸', 'クエン酸', 'PGA'], answer: 'オキサロ酢酸', short: 'オキサロ酢酸（C4）', explain: 'C4植物の最初の固定産物である4炭素化合物です。' },
-                    { label: '④', q: 'オキサロ酢酸が還元されて生じる4炭素化合物（C4）は？', options: ['リンゴ酸', 'ピルビン酸', 'フマル酸', 'GAP'], answer: 'リンゴ酸', short: 'リンゴ酸（C4）', explain: 'オキサロ酢酸（C4）が NADPH などで還元されてリンゴ酸（C4）になります。' },
-                    { label: '⑤', q: 'リンゴ酸が脱炭酸してCO₂を放出した後に残る3炭素化合物（C3）は？', options: ['ピルビン酸', 'PEP', 'PGA', 'GAP'], answer: 'ピルビン酸', short: 'ピルビン酸（C3）', explain: 'リンゴ酸（C4）から CO₂ が取れるとピルビン酸（C3）になります。ATP を消費して PEP が再生されます。' },
-                    { label: '⑥', q: 'PEPにCO₂を固定してオキサロ酢酸をつくる酵素は？', options: ['PEPカルボキシラーゼ', 'ルビスコ（RuBisCO）', 'ATP合成酵素', 'アミラーゼ'], answer: 'PEPカルボキシラーゼ', short: 'PEPカルボキシラーゼ', explain: '低濃度の CO₂ にも高い親和性を持ち，O₂ とは反応しないため光呼吸が抑えられます。' }
+                    { mark: "①", tag: "C4回路（左：流入）", prompt: "気孔から葉肉細胞に取り込まれ，PEPと結合する気体は？", label: "二酸化炭素（CO₂）", display: "二酸化炭素 (CO₂)", choices: ["二酸化炭素（CO₂）", "酸素（O₂）", "窒素（N₂）", "水素（H₂）"], answer: "二酸化炭素（CO₂）", explain: "気孔から流入したCO₂は，C4回路の左側からPEPと結合します。" },
+                    { mark: "②", tag: "C4回路（下：受容体）", prompt: "CO₂と結合してオキサロ酢酸（C4）をつくるC3のCO₂受容体は？", label: "PEP", display: "PEP (C3)", choices: ["PEP", "RuBP", "ピルビン酸", "PGA"], answer: "PEP", explain: "ホスホエノールピルビン酸（PEP・C3）がCO₂を受け取ることでC4化合物ができます。" },
+                    { mark: "③", tag: "C4回路（上：最初の産物）", prompt: "PEP（C3）とCO₂（C1）の結合によって最初にできるC4化合物は？", label: "オキサロ酢酸", display: "オキサロ酢酸 (C4)", choices: ["オキサロ酢酸", "リンゴ酸", "クエン酸", "ピルビン酸"], answer: "オキサロ酢酸", explain: "C4植物の名前の由来は，最初にできる安定な物質が炭素数4のオキサロ酢酸であることによります。" },
+                    { mark: "④", tag: "C4回路（右：輸送物質）", prompt: "オキサロ酢酸（C4）が還元されてでき，脱炭酸でCO₂を放出するC4化合物は？", label: "リンゴ酸", display: "リンゴ酸 (C4)", choices: ["リンゴ酸", "ピルビン酸", "オキサロ酢酸", "コハク酸"], answer: "リンゴ酸", explain: "リンゴ酸（C4）が脱炭酸されるとCO₂を放出してピルビン酸（C3）になります。" },
+                    { mark: "⑤", tag: "C4回路（右下：再生前）", prompt: "リンゴ酸（C4）からCO₂が1つ抜けて（脱炭酸されて）生じるC3化合物は？", label: "ピルビン酸", display: "ピルビン酸 (C3)", choices: ["ピルビン酸", "PEP", "GAP", "PGA"], answer: "ピルビン酸", explain: "炭素数4のリンゴ酸からCO₂（C1）が抜けることでピルビン酸（C3）になり，ATPを使ってPEPへ再生されます。" },
+                    { mark: "⑥", tag: "C4回路（中央矢印：酵素）", prompt: "PEPとCO₂を結合させてオキサロ酢酸をつくる酵素は？", label: "PEPカルボキシラーゼ", display: "PEPカルボキシラーゼ", choices: ["PEPカルボキシラーゼ", "ルビスコ（RuBisCO）", "ATP合成酵素", "カタラーゼ"], answer: "PEPカルボキシラーゼ", explain: "PEPカルボキシラーゼはO₂と反応せず，低濃度のCO₂でも高い親和性で固定できます。" }
                 ],
                 calvin: [
-                    { label: '①', q: '脱炭酸で生じたCO₂を受け取る5炭素化合物（C5）は？', options: ['RuBP', 'PGA', 'GAP', 'PEP'], answer: 'RuBP', short: 'RuBP（C5）', explain: 'リブロースビスリン酸（C5）。CO₂ を固定して不安定な C6 を経て 2分子の PGA（C3）になります。' },
-                    { label: '②', q: '維管束鞘細胞でCO₂をRuBPに固定する酵素は？', options: ['ルビスコ（RuBisCO）', 'PEPカルボキシラーゼ', 'ATP合成酵素', 'カタラーゼ'], answer: 'ルビスコ（RuBisCO）', short: 'ルビスコ', explain: '高濃度の CO₂ 環境下で効率よくカルビン回路を回し，光呼吸を防ぎます。' },
-                    { label: '③', q: 'RuBPとCO₂が結合して最初にできる3炭素化合物（C3）は？', options: ['PGA', 'GAP', 'RuBP', 'リンゴ酸'], answer: 'PGA', short: 'PGA（C3）', explain: 'ホスホグリセリン酸（C3）。ATP・NADPH で還元されて GAP になります。' },
-                    { label: '④', q: 'PGAがATPとNADPHで還元されて生じる3炭素化合物は？', options: ['GAP', 'PGA', 'ピルビン酸', 'オキサロ酢酸'], answer: 'GAP', short: 'GAP（C3）', explain: 'グリセルアルデヒドリン酸（C3）。一部が有機物合成へ進み，残りは RuBP 再生に使われます。' },
-                    { label: '⑤', q: 'カルビン回路のGAPから合成される主な最終産物は？', options: ['有機物（グルコースなど）', '二酸化炭素（CO₂）', 'ピルビン酸', 'PEP'], answer: '有機物（グルコースなど）', short: '有機物（グルコースなど）', explain: '合成された糖（グルコースなど）は維管束の師管を通じて植物全体へ運ばれます。' }
+                    { mark: "①", tag: "カルビン回路（CO₂受容体）", prompt: "脱炭酸で生じたCO₂（C1）を受け取る炭素数5（C5）の物質は？", label: "RuBP", display: "RuBP (C5)", choices: ["RuBP", "PEP", "PGA", "GAP"], answer: "RuBP", explain: "リブロース1,5-ビスリン酸（RuBP・C5）がCO₂と結合して回路が回転します。" },
+                    { mark: "②", tag: "カルビン回路（酵素）", prompt: "CO₂をRuBPに結合させる炭素固定酵素は？", label: "ルビスコ", display: "ルビスコ (RuBisCO)", choices: ["ルビスコ", "PEPカルボキシラーゼ", "ATP合成酵素", "デヒドロゲナーゼ"], answer: "ルビスコ", explain: "維管束鞘細胞内ではCO₂濃度が高められているため，ルビスコは光呼吸を抑えて効率よくはたらきます。" },
+                    { mark: "③", tag: "カルビン回路（最初の産物）", prompt: "CO₂とRuBPの反応後に生じる炭素数3（C3）の物質は？", label: "PGA", display: "PGA (C3)", choices: ["PGA", "GAP", "オキサロ酢酸", "リンゴ酸"], answer: "PGA", explain: "ホスホグリセリン酸（PGA・C3）はATPとNADPHによって還元され，GAPになります。" },
+                    { mark: "④", tag: "カルビン回路（還元産物）", prompt: "PGAがATP・NADPHで還元されて生じる炭素数3（C3）の物質は？", label: "GAP", display: "GAP (C3)", choices: ["GAP", "PGA", "RuBP", "ピルビン酸"], answer: "GAP", explain: "グリセルアルデヒド3-リン酸（GAP）の一部が有機物合成に使われ，残りはATPを消費してRuBPへ再生されます。" },
+                    { mark: "⑤", tag: "カルビン回路（最終産物）", prompt: "GAPから合成されるグルコースなどの物質の総称は？", label: "有機物", display: "有機物 (グルコース等)", choices: ["有機物", "二酸化炭素", "アンモニア", "リン酸"], answer: "有機物", explain: "カルビン回路でつくられた有機物は維管束の師管を通って植物体全体へ運ばれます。" }
                 ]
             },
+
+            /* ---------- CAM植物 ---------- */
             cam: {
                 cycle: [
-                    { label: '①', q: '乾燥に強いCAM植物が，水分の蒸散を抑えるため夜間にだけ開く隙間は？', options: ['気孔', '維管束', '道管', '師管'], answer: '気孔', short: '気孔', explain: '昼間は気孔を閉じて乾燥を防ぎ，気温が低く湿度が高い夜間に気孔を開いてCO₂を取り込みます。' },
-                    { label: '②', q: '気孔を開いてCO₂を取り込み，C4回路でリンゴ酸をつくって液胞に蓄える時間帯は？', options: ['夜間', '昼間', '正午のみ', '乾燥時のみ'], answer: '夜間', short: '夜間', explain: '夜間に取り込んだCO₂をPEPカルボキシラーゼで固定し，リンゴ酸として液胞に貯蔵します。' },
-                    { label: '③', q: '気孔を閉じたまま，液胞からリンゴ酸を取り出してカルビン回路を進める時間帯は？', options: ['昼間', '夜間', '真夜中', '暗黒時のみ'], answer: '昼間', short: '昼間', explain: '光エネルギー（ATP・NADPH）が得られる昼間に，液胞から放出したCO₂で有機物を合成します。' },
-                    { label: '④', q: 'CAM植物でC4回路とカルビン回路の両方が時間差で行われる細胞は？', options: ['葉肉細胞', '維管束鞘細胞', '表皮細胞', '孔辺細胞'], answer: '葉肉細胞', short: '葉肉細胞', explain: 'C4植物は2種類の細胞で「空間的分離」を行いますが，CAM植物は同一の葉肉細胞内で「時間的分離」を行います。' },
-                    { label: '⑤', q: '夜間に合成したリンゴ酸を一時的に貯蔵しておく細胞小器官は？', options: ['液胞', 'ミトコンドリア', '核', 'リボソーム'], answer: '液胞', short: '液胞', explain: '夜間は液胞内に大量のリンゴ酸が蓄積されるため酸性度が高まり，昼間に脱炭酸されて消費されます。' }
+                    { mark: "①", tag: "CAM植物（昼夜の分離）", prompt: "表皮にあり，夜間に開いてCO₂を取り込み昼間に閉じるすきまは？", label: "気孔", display: "気孔", choices: ["気孔", "維管束", "葉緑体", "道管"], answer: "気孔", explain: "CAM植物は水分の蒸散を抑えるため，気温の低い夜間に気孔を開け，高温で乾燥する昼間に気孔を閉じます。" },
+                    { mark: "②", tag: "CAM植物（時間的分離）", prompt: "気孔を開いてCO₂を固定し，液胞にリンゴ酸を貯める時間帯は？", label: "夜間", display: "🌙 夜間", choices: ["夜間", "昼間", "正午のみ", "常時"], answer: "夜間", explain: "夜間にCO₂を取り込み，C4回路（PEPカルボキシラーゼ）によってリンゴ酸に変えて液胞に貯蔵します。" },
+                    { mark: "③", tag: "CAM植物（時間的分離）", prompt: "気孔を閉じ，光エネルギーを使ってカルビン回路を進める時間帯は？", label: "昼間", display: "☀ 昼間", choices: ["昼間", "夜間", "深夜のみ", "雨天のみ"], answer: "昼間", explain: "昼間に気孔を閉じて蒸散を防ぎつつ，液胞から放出したリンゴ酸の脱炭酸で得たCO₂でカルビン回路を回します。" },
+                    { mark: "④", tag: "CAM植物（場所）", prompt: "CAM植物において，C4回路とカルビン回路の両方が行われる同じ細胞は？", label: "葉肉細胞", display: "葉肉細胞", choices: ["葉肉細胞", "維管束鞘細胞", "表皮細胞", "孔辺細胞"], answer: "葉肉細胞", explain: "C4植物は細胞を分ける「空間的分離」ですが，CAM植物は同じ葉肉細胞内で時間を分ける「時間的分離」を行います。" },
+                    { mark: "⑤", tag: "CAM植物（貯蔵場所）", prompt: "夜間に生成したリンゴ酸を一時的に大量貯蔵する細胞小器官は？", label: "液胞", display: "液胞", choices: ["液胞", "葉緑体", "ミトコンドリア", "核"], answer: "液胞", explain: "夜間に合成されたリンゴ酸は液胞内に貯蔵され，昼間になると放出・脱炭酸されてCO₂を供給します。" }
                 ],
                 c4: [
-                    { label: '①', q: '夜間に気孔から葉肉細胞に流入し，PEPに結合して固定される気体は？', options: ['二酸化炭素（CO₂）', '酸素（O₂）', '窒素（N₂）', '水素（H₂）'], answer: '二酸化炭素（CO₂）', short: '二酸化炭素（CO₂）', explain: '左側から流入する CO₂ は，夜間に PEPカルボキシラーゼのはたらきで PEP に固定されます。' },
-                    { label: '②', q: 'C4回路でCO₂を受け取る3炭素化合物（C3）は？', options: ['PEP（ホスホエノールピルビン酸）', 'ピルビン酸', 'RuBP', 'PGA'], answer: 'PEP（ホスホエノールピルビン酸）', short: 'PEP（C3）', explain: 'ホスホエノールピルビン酸（C3）。CO₂ を受け取ってオキサロ酢酸（C4）になります。' },
-                    { label: '③', q: 'PEPとCO₂が結合して最初に生成される4炭素化合物（C4）は？', options: ['オキサロ酢酸', 'リンゴ酸', 'クエン酸', 'PGA'], answer: 'オキサロ酢酸', short: 'オキサロ酢酸（C4）', explain: 'C4植物・CAM植物に共通する最初の固定産物である4炭素化合物です。' },
-                    { label: '④', q: 'オキサロ酢酸が還元されて生じ，液胞に蓄えられる4炭素化合物（C4）は？', options: ['リンゴ酸', 'ピルビン酸', 'フマル酸', 'GAP'], answer: 'リンゴ酸', short: 'リンゴ酸（C4）', explain: '夜間に液胞に貯蔵され，昼間に脱炭酸されて CO₂ をカルビン回路へ供給します。' },
-                    { label: '⑤', q: '昼間にリンゴ酸が脱炭酸してCO₂を放出した後に残る3炭素化合物（C3）は？', options: ['ピルビン酸', 'PEP', 'PGA', 'GAP'], answer: 'ピルビン酸', short: 'ピルビン酸（C3）', explain: 'リンゴ酸（C4）から CO₂ が取れるとピルビン酸（C3）になり，ATP を消費して PEP が再生されます。' },
-                    { label: '⑥', q: '夜間にPEPにCO₂を固定してオキサロ酢酸をつくる酵素は？', options: ['PEPカルボキシラーゼ', 'ルビスコ（RuBisCO）', 'ATP合成酵素', 'アミラーゼ'], answer: 'PEPカルボキシラーゼ', short: 'PEPカルボキシラーゼ', explain: '低濃度の CO₂ にも高い親和性を持ち，O₂ とは反応しないため効率よく CO₂ を固定できます。' },
-                    { label: '⑦', q: '夜間に合成されたリンゴ酸を昼間まで一時的に貯蔵しておく細胞小器官は？', options: ['液胞', '葉緑体', 'ミトコンドリア', '核'], answer: '液胞', short: '液胞', explain: 'リンゴ酸は液胞内に蓄えられ，昼間になると放出されて脱炭酸反応へ進みます。' }
+                    { mark: "①", tag: "C4回路（左：流入）", prompt: "夜間に気孔から葉肉細胞に取り込まれ，PEPと結合する気体は？", label: "二酸化炭素（CO₂）", display: "二酸化炭素 (CO₂)", choices: ["二酸化炭素（CO₂）", "酸素（O₂）", "窒素（N₂）", "水素（H₂）"], answer: "二酸化炭素（CO₂）", explain: "夜間に開いた気孔から流入したCO₂は，C4回路の左側からPEPと結合します。" },
+                    { mark: "②", tag: "C4回路（下：受容体）", prompt: "CO₂と結合してオキサロ酢酸（C4）をつくるC3のCO₂受容体は？", label: "PEP", display: "PEP (C3)", choices: ["PEP", "RuBP", "ピルビン酸", "PGA"], answer: "PEP", explain: "ホスホエノールピルビン酸（PEP・C3）がCO₂を受け取ることでC4化合物ができます。" },
+                    { mark: "③", tag: "C4回路（上：最初の産物）", prompt: "PEP（C3）とCO₂（C1）の結合によって最初にできるC4化合物は？", label: "オキサロ酢酸", display: "オキサロ酢酸 (C4)", choices: ["オキサロ酢酸", "リンゴ酸", "クエン酸", "ピルビン酸"], answer: "オキサロ酢酸", explain: "夜間のCO₂固定で最初にできる安定な物質は炭素数4のオキサロ酢酸です。" },
+                    { mark: "④", tag: "C4回路（右：貯蔵物質）", prompt: "オキサロ酢酸（C4）が還元されてでき，夜間に液胞へ貯蔵されるC4化合物は？", label: "リンゴ酸", display: "リンゴ酸 (C4)", choices: ["リンゴ酸", "ピルビン酸", "オキサロ酢酸", "コハク酸"], answer: "リンゴ酸", explain: "リンゴ酸（C4）は液胞に貯えられ，昼間になると脱炭酸されてCO₂を放出します。" },
+                    { mark: "⑤", tag: "C4回路（右下：再生前）", prompt: "昼間にリンゴ酸（C4）からCO₂が1つ抜けて（脱炭酸されて）生じるC3化合物は？", label: "ピルビン酸", display: "ピルビン酸 (C3)", choices: ["ピルビン酸", "PEP", "GAP", "PGA"], answer: "ピルビン酸", explain: "炭素数4のリンゴ酸からCO₂（C1）が抜けることでピルビン酸（C3）になり，ATPを使ってPEPへ再生されます。" },
+                    { mark: "⑥", tag: "C4回路（中央矢印：酵素）", prompt: "PEPとCO₂を結合させてオキサロ酢酸をつくる酵素は？", label: "PEPカルボキシラーゼ", display: "PEPカルボキシラーゼ", choices: ["PEPカルボキシラーゼ", "ルビスコ（RuBisCO）", "ATP合成酵素", "カタラーゼ"], answer: "PEPカルボキシラーゼ", explain: "PEPカルボキシラーゼはO₂と反応せず，夜間に低濃度のCO₂でも効率よく固定できます。" },
+                    { mark: "⑦", tag: "C4回路（貯蔵場所）", prompt: "夜間に生成されたリンゴ酸を一時的に貯蔵しておく細胞小器官（破線で囲まれた場所）は？", label: "液胞", display: "液胞", choices: ["液胞", "葉緑体", "ミトコンドリア", "リボソーム"], answer: "液胞", explain: "CAM植物は夜間に固定したリンゴ酸を液胞に蓄え，昼間にそこから取り出して脱炭酸しCO₂を供給します。" }
                 ],
                 calvin: [
-                    { label: '①', q: '昼間の脱炭酸で生じたCO₂を受け取る5炭素化合物（C5）は？', options: ['RuBP', 'PGA', 'GAP', 'PEP'], answer: 'RuBP', short: 'RuBP（C5）', explain: 'リブロースビスリン酸（C5）。CO₂ を固定して不安定な C6 を経て 2分子の PGA（C3）になります。' },
-                    { label: '②', q: '昼間に葉肉細胞内でCO₂をRuBPに固定する酵素は？', options: ['ルビスコ（RuBisCO）', 'PEPカルボキシラーゼ', 'ATP合成酵素', 'カタラーゼ'], answer: 'ルビスコ（RuBisCO）', short: 'ルビスコ', explain: '気孔が閉じた状態でもリンゴ酸由来の高濃度 CO₂ が供給されるため，光呼吸が抑えられます。' },
-                    { label: '③', q: 'RuBPとCO₂が結合して最初にできる3炭素化合物（C3）は？', options: ['PGA', 'GAP', 'RuBP', 'リンゴ酸'], answer: 'PGA', short: 'PGA（C3）', explain: 'ホスホグリセリン酸（C3）。ATP・NADPH で還元されて GAP になります。' },
-                    { label: '④', q: 'PGAがATPとNADPHで還元されて生じる3炭素化合物は？', options: ['GAP', 'PGA', 'ピルビン酸', 'オキサロ酢酸'], answer: 'GAP', short: 'GAP（C3）', explain: 'グリセルアルデヒドリン酸（C3）。一部が有機物合成へ進み，残りは RuBP 再生に使われます。' },
-                    { label: '⑤', q: 'カルビン回路のGAPから合成される主な最終産物は？', options: ['有機物（グルコースなど）', '二酸化炭素（CO₂）', 'ピルビン酸', 'PEP'], answer: '有機物（グルコースなど）', short: '有機物（グルコースなど）', explain: '昼間に光エネルギーを利用して糖などの有機物を合成し，乾燥地でも生育できます。' }
+                    { mark: "①", tag: "カルビン回路（CO₂受容体）", prompt: "脱炭酸で生じたCO₂（C1）を受け取る炭素数5（C5）の物質は？", label: "RuBP", display: "RuBP (C5)", choices: ["RuBP", "PEP", "PGA", "GAP"], answer: "RuBP", explain: "リブロース1,5-ビスリン酸（RuBP・C5）がCO₂と結合して回路が回転します。" },
+                    { mark: "②", tag: "カルビン回路（酵素）", prompt: "CO₂をRuBPに結合させる炭素固定酵素は？", label: "ルビスコ", display: "ルビスコ (RuBisCO)", choices: ["ルビスコ", "PEPカルボキシラーゼ", "ATP合成酵素", "デヒドロゲナーゼ"], answer: "ルビスコ", explain: "昼間の葉肉細胞内は脱炭酸によってCO₂濃度が高いため，ルビスコが効率よくはたらきます。" },
+                    { mark: "③", tag: "カルビン回路（最初の産物）", prompt: "CO₂とRuBPの反応後に生じる炭素数3（C3）の物質は？", label: "PGA", display: "PGA (C3)", choices: ["PGA", "GAP", "オキサロ酢酸", "リンゴ酸"], answer: "PGA", explain: "ホスホグリセリン酸（PGA・C3）はATPとNADPHによって還元され，GAPになります。" },
+                    { mark: "④", tag: "カルビン回路（還元産物）", prompt: "PGAがATP・NADPHで還元されて生じる炭素数3（C3）の物質は？", label: "GAP", display: "GAP (C3)", choices: ["GAP", "PGA", "RuBP", "ピルビン酸"], answer: "GAP", explain: "グリセルアルデヒド3-リン酸（GAP）の一部が有機物合成に使われ，残りはATPを消費してRuBPへ再生されます。" },
+                    { mark: "⑤", tag: "カルビン回路（最終産物）", prompt: "GAPから合成されるグルコースなどの物質の総称は？", label: "有機物", display: "有機物 (グルコース等)", choices: ["有機物", "二酸化炭素", "アンモニア", "リン酸"], answer: "有機物", explain: "昼間の光化学反応で得られたATP・NADPHを使って，カルビン回路で有機物が合成されます。" }
                 ]
             }
         };
 
-        /* =========================================================
-         * 2. アプリ状態管理
-         * ========================================================= */
-        let currentTrack = 'home'; // 'home' | 'resp' | 'photo' | 'ferm' | 'c4' | 'cam'
-        let currentScene = 'home';
-        let appMode = 'quiz';      // 'quiz' | 'explain'
+        /* ==================== 2. 統合アプリケーション状態 ==================== */
+        const appState = {
+            appMode: 'quiz',       // 'quiz' | 'explain'
+            currentTrack: 'home',  // 'home' | 'resp' | 'photo' | 'ferm' | 'c4' | 'cam'
+            currentScene: 'home',
 
-        const respState = { glycoCleared: false, tcaCleared: false, etcCleared: false };
-        const photoState = { thylaCleared: false, calvinCleared: false };
-        const fermState = { alcoholCleared: false, lacticCleared: false };
-        const c4State = { leafCleared: false, c4Cleared: false, calvinCleared: false };
-        const camState = { cycleCleared: false, c4Cleared: false, calvinCleared: false };
+            // 問題ごとの解答状態（track -> stage -> Set）
+            solved: {
+                resp: { glycolysis: new Set(), tca: new Set(), etc: new Set() },
+                photo: { thylakoid: new Set(), calvin: new Set() },
+                ferm: { alcohol: new Set(), lactic: new Set() },
+                c4: { leaf: new Set(), c4: new Set(), calvin: new Set() },
+                cam: { cycle: new Set(), c4: new Set(), calvin: new Set() }
+            },
 
-        const solved = {
-            resp:  { glycolysis: new Set(), tca: new Set(), etc: new Set() },
-            photo: { thylakoid: new Set(), calvin: new Set() },
-            ferm:  { alcohol: new Set(), lactic: new Set() },
-            c4:    { leaf: new Set(), c4: new Set(), calvin: new Set() },
-            cam:   { cycle: new Set(), c4: new Set(), calvin: new Set() }
+            // 各トラックの進行フラグ
+            resp: { step: 1, finished: false },
+            photo: { step: 1, finished: false },
+            ferm: { doneAlcohol: false, doneLactic: false },
+            c4: { doneLeaf: false, doneC4: false, doneCalvin: false },
+            cam: { doneCycle: false, doneC4: false, doneCalvin: false }
         };
 
-        let activeQuiz = null;
+        let activeQuiz = null; // { track, stage, idx }
 
-        const allSections = {
-            'home':            document.getElementById('scene-home'),
-            'resp-map':        document.getElementById('resp-scene-map'),
-            'resp-glycolysis': document.getElementById('resp-scene-glycolysis'),
-            'resp-tca':        document.getElementById('resp-scene-tca'),
-            'resp-etc':        document.getElementById('resp-scene-etc'),
-            'photo-map':       document.getElementById('photo-scene-map'),
-            'photo-thylakoid': document.getElementById('photo-scene-thylakoid'),
-            'photo-calvin':    document.getElementById('photo-scene-calvin'),
-            'ferm-map':        document.getElementById('ferm-scene-map'),
-            'ferm-alcohol':    document.getElementById('ferm-scene-alcohol'),
-            'ferm-lactic':     document.getElementById('ferm-scene-lactic'),
-            'c4-map':          document.getElementById('c4-scene-map'),
-            'c4-leaf':         document.getElementById('c4-scene-leaf'),
-            'c4-c4':           document.getElementById('c4-scene-c4'),
-            'c4-calvin':       document.getElementById('c4-scene-calvin'),
-            'cam-map':         document.getElementById('cam-scene-map'),
-            'cam-cycle':       document.getElementById('cam-scene-cycle'),
-            'cam-c4':          document.getElementById('cam-scene-c4'),
-            'cam-calvin':      document.getElementById('cam-scene-calvin')
-        };
+        /* ==================== 3. ユーティリティ（全トラックのセクションID管理） ==================== */
+        const ALL_SECTION_IDS = [
+            'scene-home',
+            'resp-scene-map', 'resp-scene-glycolysis', 'resp-scene-tca', 'resp-scene-etc',
+            'photo-scene-map', 'photo-scene-thylakoid', 'photo-scene-calvin',
+            'ferm-scene-map', 'ferm-scene-alcohol', 'ferm-scene-lactic',
+            'c4-scene-map', 'c4-scene-leaf', 'c4-scene-c4', 'c4-scene-calvin',
+            'cam-scene-map', 'cam-scene-cycle', 'cam-scene-c4', 'cam-scene-calvin'
+        ];
 
-        const btnBackHome        = document.getElementById('btn-back-home');
-        const btnBackMap         = document.getElementById('btn-back-map');
-        const btnResetHeader     = document.getElementById('btn-reset-header');
-        const headerTitle        = document.getElementById('header-title');
-        const headerSubtitle     = document.getElementById('header-subtitle');
-        const modeBtnQuiz        = document.getElementById('mode-btn-quiz');
-        const modeBtnExplain     = document.getElementById('mode-btn-explain');
-        const respStepIndicator  = document.getElementById('resp-step-indicator');
-        const photoStepIndicator = document.getElementById('photo-step-indicator');
-        const fermStepIndicator  = document.getElementById('ferm-step-indicator');
-        const c4StepIndicator    = document.getElementById('c4-step-indicator');
-        const camStepIndicator   = document.getElementById('cam-step-indicator');
-        const toastMsg           = document.getElementById('toast-msg');
-
-        let toastTimer = null;
-        function showToast(text) {
-            toastMsg.textContent = text;
-            toastMsg.classList.remove('hidden');
-            clearTimeout(toastTimer);
-            toastTimer = setTimeout(() => toastMsg.classList.add('hidden'), 2600);
+        function showInfo(title, body) {
+            document.getElementById('info-modal-title').textContent = title;
+            document.getElementById('info-modal-body').textContent = body;
+            document.getElementById('info-modal').classList.remove('hidden');
         }
 
-        /* =========================================================
-         * 3. 画面切り替え（ルーター）
-         * ========================================================= */
-        function goToScene(sceneKey) {
-            currentScene = sceneKey;
-            Object.values(allSections).forEach(el => el.classList.add('hidden'));
-            allSections[sceneKey].classList.remove('hidden');
+        function setHidden(id, isHidden) {
+            const el = document.getElementById(id);
+            if (el) el.classList.toggle('hidden', isHidden);
+        }
 
-            respStepIndicator.classList.add('hidden');
-            photoStepIndicator.classList.add('hidden');
-            fermStepIndicator.classList.add('hidden');
-            c4StepIndicator.classList.add('hidden');
-            camStepIndicator.classList.add('hidden');
-            btnBackHome.classList.add('hidden');
-            btnBackMap.classList.add('hidden');
-
-            if (sceneKey === 'home') {
-                currentTrack = 'home';
-                headerTitle.textContent = '代謝の反応経路';
-                headerSubtitle.textContent = '学びたい反応経路を選択してください。';
-                btnResetHeader.classList.add('hidden');
-            } else if (sceneKey.startsWith('resp-')) {
-                currentTrack = 'resp';
-                headerTitle.textContent = '呼吸の反応経路';
-                headerSubtitle.textContent = '細胞マップから各反応経路（解糖系 → クエン酸回路 → 電子伝達系）へ進もう。';
-                respStepIndicator.classList.remove('hidden');
-                btnResetHeader.classList.remove('hidden');
-                if (sceneKey === 'resp-map') {
-                    btnBackHome.classList.remove('hidden');
-                    updateRespMapUI();
-                } else {
-                    btnBackMap.classList.remove('hidden');
-                }
-            } else if (sceneKey.startsWith('photo-')) {
-                currentTrack = 'photo';
-                headerTitle.textContent = '光合成の反応経路';
-                headerSubtitle.textContent = 'チラコイド膜とストロマを舞台に，光エネルギーから有機物合成までの流れをたどろう。';
-                photoStepIndicator.classList.remove('hidden');
-                btnResetHeader.classList.remove('hidden');
-                if (sceneKey === 'photo-map') {
-                    btnBackHome.classList.remove('hidden');
-                    updatePhotoMapUI();
-                } else {
-                    btnBackMap.classList.remove('hidden');
-                }
-            } else if (sceneKey.startsWith('ferm-')) {
-                currentTrack = 'ferm';
-                headerTitle.textContent = '発酵の反応経路';
-                headerSubtitle.textContent = '無酸素条件下の細胞質基質で進むアルコール発酵・乳酸発酵をたどろう。';
-                fermStepIndicator.classList.remove('hidden');
-                btnResetHeader.classList.remove('hidden');
-                if (sceneKey === 'ferm-map') {
-                    btnBackHome.classList.remove('hidden');
-                    updateFermMapUI();
-                } else {
-                    btnBackMap.classList.remove('hidden');
-                }
-            } else if (sceneKey.startsWith('c4-')) {
-                currentTrack = 'c4';
-                headerTitle.textContent = 'C4植物の光合成';
-                headerSubtitle.textContent = 'クランツ構造を舞台に，葉の断面・C4回路・カルビン回路をたどろう。';
-                c4StepIndicator.classList.remove('hidden');
-                btnResetHeader.classList.remove('hidden');
-                if (sceneKey === 'c4-map') {
-                    btnBackHome.classList.remove('hidden');
-                    updateC4MapUI();
-                } else {
-                    btnBackMap.classList.remove('hidden');
-                }
-            } else if (sceneKey.startsWith('cam-')) {
-                currentTrack = 'cam';
-                headerTitle.textContent = 'CAM植物の光合成';
-                headerSubtitle.textContent = '昼夜の時間的分離を舞台に，C4回路・液胞貯蔵・カルビン回路をたどろう。';
-                camStepIndicator.classList.remove('hidden');
-                btnResetHeader.classList.remove('hidden');
-                if (sceneKey === 'cam-map') {
-                    btnBackHome.classList.remove('hidden');
-                    updateCamMapUI();
-                } else {
-                    btnBackMap.classList.remove('hidden');
-                }
+        function shuffleArray(arr) {
+            const a = arr.slice();
+            for (let i = a.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [a[i], a[j]] = [a[j], a[i]];
             }
+            return a;
+        }
 
+        function hideAllSections() {
+            ALL_SECTION_IDS.forEach(id => setHidden(id, true));
+        }
+
+        /* ==================== 4. ヘッダー・モード・ナビゲーション管理 ==================== */
+        function updateModeButtonsUI() {
+            const qBtn = document.getElementById('mode-btn-quiz');
+            const eBtn = document.getElementById('mode-btn-explain');
+            if (appState.appMode === 'quiz') {
+                qBtn.className = "px-3 py-1 rounded-lg text-xs font-extrabold transition-all bg-blue-600 text-white shadow-sm whitespace-nowrap";
+                eBtn.className = "px-3 py-1 rounded-lg text-xs font-extrabold transition-all text-slate-600 hover:text-slate-900 whitespace-nowrap";
+            } else {
+                qBtn.className = "px-3 py-1 rounded-lg text-xs font-extrabold transition-all text-slate-600 hover:text-slate-900 whitespace-nowrap";
+                eBtn.className = "px-3 py-1 rounded-lg text-xs font-extrabold transition-all bg-sky-600 text-white shadow-sm whitespace-nowrap";
+            }
+        }
+
+        function updateHeaderForCurrentView() {
+            const title = document.getElementById('header-title');
+            const subtitle = document.getElementById('header-subtitle');
+            const isHome = appState.currentTrack === 'home';
+            const isMap = appState.currentScene.endsWith('-map');
+
+            setHidden('btn-back-home', isHome);
+            setHidden('btn-back-map', isHome || isMap);
+            setHidden('btn-reset-header', isHome);
+
+            setHidden('resp-step-indicator', appState.currentTrack !== 'resp');
+            setHidden('photo-step-indicator', appState.currentTrack !== 'photo');
+            setHidden('ferm-step-indicator', appState.currentTrack !== 'ferm');
+            setHidden('c4-step-indicator', appState.currentTrack !== 'c4');
+            setHidden('cam-step-indicator', appState.currentTrack !== 'cam');
+
+            if (isHome) {
+                title.textContent = "代謝の反応経路";
+                subtitle.textContent = "学びたい反応経路を選択してください。";
+            } else if (appState.currentTrack === 'resp') {
+                title.textContent = "呼吸の反応経路";
+                subtitle.textContent = "マップで場所を選び，各段階の空欄を答えよう。";
+            } else if (appState.currentTrack === 'photo') {
+                title.textContent = "光合成の反応経路";
+                subtitle.textContent = "チラコイド膜 → カルビン回路の流れを学ぼう。";
+            } else if (appState.currentTrack === 'ferm') {
+                title.textContent = "発酵の反応経路";
+                subtitle.textContent = "アルコール発酵と乳酸発酵を比較しながら学ぼう。";
+            } else if (appState.currentTrack === 'c4') {
+                title.textContent = "C4植物の光合成";
+                subtitle.textContent = "葉の断面 → C4回路 → カルビン回路の流れを学ぼう。";
+            } else if (appState.currentTrack === 'cam') {
+                title.textContent = "CAM植物の光合成";
+                subtitle.textContent = "昼夜の分離 → C4回路 → カルビン回路の流れを学ぼう。";
+            }
+        }
+
+        function goToScene(track, sceneId) {
+            appState.currentTrack = track;
+            appState.currentScene = sceneId;
+            hideAllSections();
+            setHidden(sceneId, false);
+            updateHeaderForCurrentView();
+
+            if (track === 'resp') updateRespMapUI();
+            if (track === 'photo') updatePhotoMapUI();
+            if (track === 'ferm') updateFermMapUI();
+            if (track === 'c4') updateC4MapUI();
+            if (track === 'cam') updateCamMapUI();
+
+            applyModeToAllStages();
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
-        document.getElementById('hub-btn-resp').addEventListener('click', () => goToScene('resp-map'));
-        document.getElementById('hub-btn-photo').addEventListener('click', () => goToScene('photo-map'));
-        document.getElementById('hub-btn-ferm').addEventListener('click', () => goToScene('ferm-map'));
-        document.getElementById('hub-btn-c4').addEventListener('click', () => goToScene('c4-map'));
-        document.getElementById('hub-btn-cam').addEventListener('click', () => goToScene('cam-map'));
-        btnBackHome.addEventListener('click', () => goToScene('home'));
-        btnBackMap.addEventListener('click', () => {
-            if (currentTrack !== 'home') goToScene(`${currentTrack}-map`);
-        });
-        btnResetHeader.addEventListener('click', () => {
-            if (currentTrack !== 'home') resetTrack(currentTrack);
-        });
-
-        /* =========================================================
-         * 4. 各トラックのマップUI更新
-         * ========================================================= */
+        /* ==================== 5. 各トラックのマップ・UI更新 ==================== */
         function updateRespMapUI() {
-            const zoneCyto    = document.getElementById('resp-zone-cytoplasm');
-            const zoneMatrix  = document.getElementById('resp-zone-matrix');
-            const zoneCristae = document.getElementById('resp-zone-cristae');
-            const guidePath   = document.getElementById('resp-pyruvate-guide-path');
-            const animGroup   = document.getElementById('resp-pyruvate-anim-group');
-            const stepLabel   = document.getElementById('resp-map-step-label');
-            const instruction = document.getElementById('resp-map-instruction');
-            const badge1 = document.getElementById('resp-badge-step1');
-            const badge2 = document.getElementById('resp-badge-step2');
-            const badge3 = document.getElementById('resp-badge-step3');
+            const label = document.getElementById('resp-map-step-label');
+            const inst = document.getElementById('resp-map-instruction');
+            const cyto = document.getElementById('resp-zone-cytoplasm');
+            const mat = document.getElementById('resp-zone-matrix');
+            const cris = document.getElementById('resp-zone-cristae');
+            const pGuide = document.getElementById('resp-pyruvate-guide-path');
+            const pAnim = document.getElementById('resp-pyruvate-anim-group');
 
-            document.getElementById('resp-inv-pyruvate').classList.toggle('hidden', !respState.glycoCleared);
-            document.getElementById('resp-inv-coenzymes').classList.toggle('hidden', !respState.tcaCleared);
-            document.getElementById('resp-inv-complete').classList.toggle('hidden', !respState.etcCleared);
-            document.getElementById('resp-final-summary-card').classList.toggle('hidden', !respState.etcCleared);
+            const b1 = document.getElementById('resp-badge-step1');
+            const b2 = document.getElementById('resp-badge-step2');
+            const b3 = document.getElementById('resp-badge-step3');
 
-            zoneCyto.classList.remove('active-zone', 'completed-zone');
-            zoneMatrix.classList.remove('active-zone', 'locked-zone', 'completed-zone');
-            zoneCristae.classList.remove('active-zone', 'locked-zone', 'completed-zone');
+            cyto.classList.remove('active-zone', 'locked-zone', 'completed-zone');
+            mat.classList.remove('active-zone', 'locked-zone', 'completed-zone');
+            cris.classList.remove('active-zone', 'locked-zone', 'completed-zone');
 
-            if (respState.etcCleared) {
-                stepLabel.textContent = 'COMPLETE';
-                stepLabel.className = 'text-xs font-bold text-amber-600 uppercase tracking-wider';
-                instruction.textContent = '全3段階クリア！どの領域もタップして復習できます。';
-                zoneCyto.classList.add('completed-zone');
-                zoneMatrix.classList.add('completed-zone');
-                zoneCristae.classList.add('completed-zone');
-                guidePath.setAttribute('opacity', '0');
-                animGroup.classList.add('hidden');
-                badge1.className = 'px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 whitespace-nowrap';
-                badge2.className = 'px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 whitespace-nowrap';
-                badge3.className = 'px-2.5 py-1 rounded-full bg-emerald-600 text-white whitespace-nowrap';
-            } else if (respState.tcaCleared) {
-                stepLabel.textContent = 'STEP 3';
-                stepLabel.className = 'text-xs font-bold text-amber-600 uppercase tracking-wider';
-                instruction.textContent = '点滅している「ミトコンドリア内膜」をタップして電子伝達系を始めよう！';
-                zoneCyto.classList.add('completed-zone');
-                zoneMatrix.classList.add('completed-zone');
-                zoneCristae.classList.add('active-zone');
-                zoneCristae.setAttribute('stroke', '#d97706');
-                zoneCristae.setAttribute('stroke-width', '5');
-                zoneCristae.setAttribute('stroke-dasharray', '10 5');
-                guidePath.setAttribute('opacity', '0');
-                animGroup.classList.add('hidden');
-                badge1.className = 'px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 whitespace-nowrap';
-                badge2.className = 'px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 whitespace-nowrap';
-                badge3.className = 'px-2.5 py-1 rounded-full bg-amber-500 text-white whitespace-nowrap';
-            } else if (respState.glycoCleared) {
-                stepLabel.textContent = 'STEP 2';
-                stepLabel.className = 'text-xs font-bold text-emerald-600 uppercase tracking-wider';
-                instruction.textContent = 'ピルビン酸がミトコンドリアへ移動中！点滅している「マトリックス」をタップしよう。';
-                zoneCyto.classList.add('completed-zone');
-                zoneMatrix.classList.add('active-zone');
-                zoneMatrix.setAttribute('stroke-dasharray', '8 4');
-                zoneCristae.classList.add('locked-zone');
-                zoneCristae.removeAttribute('stroke-dasharray');
-                guidePath.setAttribute('opacity', '0.75');
-                animGroup.classList.remove('hidden');
-                badge1.className = 'px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 whitespace-nowrap';
-                badge2.className = 'px-2.5 py-1 rounded-full bg-emerald-600 text-white whitespace-nowrap';
-                badge3.className = 'px-2.5 py-1 rounded-full bg-slate-200 text-slate-500 whitespace-nowrap';
+            const isEx = appState.appMode === 'explain';
+            if (isEx) {
+                label.textContent = "EXPLAIN MODE";
+                inst.textContent = "すべての場所（細胞質基質・マトリックス・内膜）を自由にタップして解説を見られます。";
+                cyto.classList.add('completed-zone');
+                mat.classList.add('completed-zone');
+                cris.classList.add('completed-zone');
+                pGuide.setAttribute('opacity', '0.85');
+                pAnim.classList.remove('hidden');
+                b1.className = "px-2.5 py-1 rounded-full bg-blue-600 text-white whitespace-nowrap";
+                b2.className = "px-2.5 py-1 rounded-full bg-emerald-600 text-white whitespace-nowrap";
+                b3.className = "px-2.5 py-1 rounded-full bg-amber-600 text-white whitespace-nowrap";
+                setHidden('resp-final-summary-card', false);
+                return;
+            }
+
+            if (appState.resp.step === 1) {
+                label.textContent = "STEP 1";
+                inst.textContent = "点滅している「細胞質基質」をタップして解糖系を始めよう。";
+                cyto.classList.add('active-zone');
+                mat.classList.add('locked-zone');
+                cris.classList.add('locked-zone');
+                pGuide.setAttribute('opacity', '0');
+                pAnim.classList.add('hidden');
+                setHidden('resp-inv-pyruvate', true);
+                setHidden('resp-inv-coenzymes', true);
+                setHidden('resp-inv-complete', true);
+                setHidden('resp-final-summary-card', true);
+                b1.className = "px-2.5 py-1 rounded-full bg-blue-600 text-white whitespace-nowrap";
+                b2.className = "px-2.5 py-1 rounded-full bg-slate-200 text-slate-500 whitespace-nowrap";
+                b3.className = "px-2.5 py-1 rounded-full bg-slate-200 text-slate-500 whitespace-nowrap";
+            } else if (appState.resp.step === 2) {
+                label.textContent = "STEP 2";
+                inst.textContent = "ピルビン酸×2を獲得！点滅している「マトリックス」をタップしよう。";
+                cyto.classList.add('completed-zone');
+                mat.classList.add('active-zone');
+                cris.classList.add('locked-zone');
+                pGuide.setAttribute('opacity', '0.85');
+                pAnim.classList.remove('hidden');
+                setHidden('resp-inv-pyruvate', false);
+                setHidden('resp-inv-coenzymes', true);
+                setHidden('resp-inv-complete', true);
+                setHidden('resp-final-summary-card', true);
+                b1.className = "px-2.5 py-1 rounded-full bg-blue-100 text-blue-700 whitespace-nowrap";
+                b2.className = "px-2.5 py-1 rounded-full bg-emerald-600 text-white whitespace-nowrap";
+                b3.className = "px-2.5 py-1 rounded-full bg-slate-200 text-slate-500 whitespace-nowrap";
+            } else if (appState.resp.step === 3 && !appState.resp.finished) {
+                label.textContent = "STEP 3";
+                inst.textContent = "NADH・FADH₂を獲得！点滅している「ミトコンドリア内膜」をタップしよう。";
+                cyto.classList.add('completed-zone');
+                mat.classList.add('completed-zone');
+                cris.classList.add('active-zone');
+                pGuide.setAttribute('opacity', '0.6');
+                pAnim.classList.add('hidden');
+                setHidden('resp-inv-pyruvate', false);
+                setHidden('resp-inv-coenzymes', false);
+                setHidden('resp-inv-complete', true);
+                setHidden('resp-final-summary-card', true);
+                b1.className = "px-2.5 py-1 rounded-full bg-blue-100 text-blue-700 whitespace-nowrap";
+                b2.className = "px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-700 whitespace-nowrap";
+                b3.className = "px-2.5 py-1 rounded-full bg-amber-600 text-white whitespace-nowrap";
             } else {
-                stepLabel.textContent = 'STEP 1';
-                stepLabel.className = 'text-xs font-bold text-blue-600 uppercase tracking-wider';
-                instruction.textContent = '点滅している「細胞質基質」をタップして解糖系を始めよう。';
-                zoneCyto.classList.add('active-zone');
-                zoneMatrix.classList.add('locked-zone');
-                zoneMatrix.removeAttribute('stroke-dasharray');
-                zoneCristae.classList.add('locked-zone');
-                zoneCristae.removeAttribute('stroke-dasharray');
-                guidePath.setAttribute('opacity', '0');
-                animGroup.classList.add('hidden');
-                badge1.className = 'px-2.5 py-1 rounded-full bg-blue-600 text-white whitespace-nowrap';
-                badge2.className = 'px-2.5 py-1 rounded-full bg-slate-200 text-slate-500 whitespace-nowrap';
-                badge3.className = 'px-2.5 py-1 rounded-full bg-slate-200 text-slate-500 whitespace-nowrap';
+                label.textContent = "COMPLETE!";
+                inst.textContent = "全3段階クリア！呼吸の総収支を確認しよう。各場所は何度でも復習できます。";
+                cyto.classList.add('completed-zone');
+                mat.classList.add('completed-zone');
+                cris.classList.add('completed-zone');
+                pGuide.setAttribute('opacity', '0.6');
+                pAnim.classList.add('hidden');
+                setHidden('resp-inv-pyruvate', false);
+                setHidden('resp-inv-coenzymes', false);
+                setHidden('resp-inv-complete', false);
+                setHidden('resp-final-summary-card', false);
+                b1.className = "px-2.5 py-1 rounded-full bg-blue-100 text-blue-700 whitespace-nowrap";
+                b2.className = "px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-700 whitespace-nowrap";
+                b3.className = "px-2.5 py-1 rounded-full bg-amber-100 text-amber-700 whitespace-nowrap";
             }
         }
 
         function updatePhotoMapUI() {
-            const zoneThyla  = document.getElementById('photo-zone-thylakoid');
-            const zoneStroma = document.getElementById('photo-zone-stroma');
-            const guidePath  = document.getElementById('photo-atp-guide-path');
-            const animGroup  = document.getElementById('photo-atp-anim-group');
-            const stepLabel  = document.getElementById('photo-map-step-label');
-            const instruction = document.getElementById('photo-map-instruction');
-            const badge1 = document.getElementById('photo-badge-step1');
-            const badge2 = document.getElementById('photo-badge-step2');
+            const label = document.getElementById('photo-map-step-label');
+            const inst = document.getElementById('photo-map-instruction');
+            const thy = document.getElementById('photo-zone-thylakoid');
+            const str = document.getElementById('photo-zone-stroma');
+            const guide = document.getElementById('photo-atp-guide-path');
+            const anim = document.getElementById('photo-atp-anim-group');
+            const b1 = document.getElementById('photo-badge-step1');
+            const b2 = document.getElementById('photo-badge-step2');
 
-            document.getElementById('photo-inv-atp-nadph').classList.toggle('hidden', !photoState.thylaCleared);
-            document.getElementById('photo-inv-complete').classList.toggle('hidden', !photoState.calvinCleared);
-            document.getElementById('photo-final-summary-card').classList.toggle('hidden', !photoState.calvinCleared);
+            thy.classList.remove('active-zone', 'locked-zone', 'completed-zone');
+            str.classList.remove('active-zone', 'locked-zone', 'completed-zone');
 
-            zoneThyla.classList.remove('active-zone', 'completed-zone');
-            zoneStroma.classList.remove('active-zone', 'locked-zone', 'completed-zone');
+            if (appState.appMode === 'explain') {
+                label.textContent = "EXPLAIN MODE";
+                inst.textContent = "「チラコイド膜」「ストロマ」を自由にタップして光合成の解説を見られます。";
+                thy.classList.add('completed-zone');
+                str.classList.add('completed-zone');
+                guide.setAttribute('opacity', '0.9');
+                anim.classList.remove('hidden');
+                b1.className = "px-2.5 py-1 rounded-full bg-emerald-600 text-white whitespace-nowrap";
+                b2.className = "px-2.5 py-1 rounded-full bg-amber-600 text-white whitespace-nowrap";
+                setHidden('photo-final-summary-card', false);
+                return;
+            }
 
-            if (photoState.calvinCleared) {
-                stepLabel.textContent = 'COMPLETE';
-                stepLabel.className = 'text-xs font-bold text-emerald-600 uppercase tracking-wider';
-                instruction.textContent = '全2段階クリア！どちらの領域もタップして復習できます。';
-                zoneThyla.classList.add('completed-zone');
-                zoneStroma.classList.add('completed-zone');
-                guidePath.setAttribute('opacity', '0');
-                animGroup.classList.add('hidden');
-                badge1.className = 'px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 whitespace-nowrap';
-                badge2.className = 'px-2.5 py-1 rounded-full bg-emerald-600 text-white whitespace-nowrap';
-            } else if (photoState.thylaCleared || appMode === 'explain') {
-                stepLabel.textContent = appMode === 'explain' ? 'EXPLAIN MODE' : 'STEP 2';
-                stepLabel.className = appMode === 'explain'
-                    ? 'text-xs font-bold text-sky-600 uppercase tracking-wider'
-                    : 'text-xs font-bold text-amber-600 uppercase tracking-wider';
-                instruction.textContent = appMode === 'explain'
-                    ? '解説モードです。「チラコイド膜」または「ストロマ」をタップして解説を確認しよう。'
-                    : 'ATP・NADPHがストロマへ移動中！点滅している「ストロマ」をタップしよう。';
-                zoneThyla.classList.add('completed-zone');
-                zoneStroma.classList.add(appMode === 'explain' ? 'completed-zone' : 'active-zone');
-                guidePath.setAttribute('opacity', photoState.thylaCleared ? '0.75' : '0');
-                animGroup.classList.toggle('hidden', !photoState.thylaCleared);
-                badge1.className = 'px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 whitespace-nowrap';
-                badge2.className = appMode === 'explain'
-                    ? 'px-2.5 py-1 rounded-full bg-sky-600 text-white whitespace-nowrap'
-                    : 'px-2.5 py-1 rounded-full bg-amber-500 text-white whitespace-nowrap';
+            if (appState.photo.step === 1) {
+                label.textContent = "STEP 1";
+                inst.textContent = "点滅している「チラコイド膜」をタップして光化学反応を始めよう。";
+                thy.classList.add('active-zone');
+                str.classList.add('locked-zone');
+                guide.setAttribute('opacity', '0');
+                anim.classList.add('hidden');
+                setHidden('photo-inv-atp-nadph', true);
+                setHidden('photo-inv-complete', true);
+                setHidden('photo-final-summary-card', true);
+                b1.className = "px-2.5 py-1 rounded-full bg-emerald-600 text-white whitespace-nowrap";
+                b2.className = "px-2.5 py-1 rounded-full bg-slate-200 text-slate-500 whitespace-nowrap";
+            } else if (appState.photo.step === 2 && !appState.photo.finished) {
+                label.textContent = "STEP 2";
+                inst.textContent = "ATP・NADPHを獲得！点滅している「ストロマ」をタップしよう。";
+                thy.classList.add('completed-zone');
+                str.classList.add('active-zone');
+                guide.setAttribute('opacity', '0.9');
+                anim.classList.remove('hidden');
+                setHidden('photo-inv-atp-nadph', false);
+                setHidden('photo-inv-complete', true);
+                setHidden('photo-final-summary-card', true);
+                b1.className = "px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-700 whitespace-nowrap";
+                b2.className = "px-2.5 py-1 rounded-full bg-amber-600 text-white whitespace-nowrap";
             } else {
-                stepLabel.textContent = 'STEP 1';
-                stepLabel.className = 'text-xs font-bold text-emerald-600 uppercase tracking-wider';
-                instruction.textContent = '点滅している「チラコイド膜」をタップして光化学反応を始めよう。';
-                zoneThyla.classList.add('active-zone');
-                zoneStroma.classList.add('locked-zone');
-                guidePath.setAttribute('opacity', '0');
-                animGroup.classList.add('hidden');
-                badge1.className = 'px-2.5 py-1 rounded-full bg-emerald-600 text-white whitespace-nowrap';
-                badge2.className = 'px-2.5 py-1 rounded-full bg-slate-200 text-slate-500 whitespace-nowrap';
+                label.textContent = "COMPLETE!";
+                inst.textContent = "全2段階クリア！光合成の総収支を確認しよう。";
+                thy.classList.add('completed-zone');
+                str.classList.add('completed-zone');
+                guide.setAttribute('opacity', '0.9');
+                anim.classList.add('hidden');
+                setHidden('photo-inv-atp-nadph', false);
+                setHidden('photo-inv-complete', false);
+                setHidden('photo-final-summary-card', false);
+                b1.className = "px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-700 whitespace-nowrap";
+                b2.className = "px-2.5 py-1 rounded-full bg-amber-100 text-amber-700 whitespace-nowrap";
             }
         }
 
         function updateFermMapUI() {
-            const invAlc = document.getElementById('ferm-inv-alcohol');
-            const invLac = document.getElementById('ferm-inv-lactic');
-            const invCom = document.getElementById('ferm-inv-complete');
-            const sumCard = document.getElementById('ferm-summary-card');
-            const stepLabel = document.getElementById('ferm-map-step-label');
-            const instruction = document.getElementById('ferm-map-instruction');
-            const badge1 = document.getElementById('ferm-badge-step1');
-            const badge2 = document.getElementById('ferm-badge-step2');
+            const label = document.getElementById('ferm-map-step-label');
+            const inst = document.getElementById('ferm-map-instruction');
+            const allDone = appState.ferm.doneAlcohol && appState.ferm.doneLactic;
 
-            invAlc.classList.toggle('hidden', !fermState.alcoholCleared);
-            invLac.classList.toggle('hidden', !fermState.lacticCleared);
-            const both = fermState.alcoholCleared && fermState.lacticCleared;
-            invCom.classList.toggle('hidden', !both);
-            sumCard.classList.toggle('hidden', !both);
+            setHidden('ferm-inv-alcohol', !appState.ferm.doneAlcohol);
+            setHidden('ferm-inv-lactic', !appState.ferm.doneLactic);
+            setHidden('ferm-inv-complete', !allDone);
+            setHidden('ferm-summary-card', !(allDone || appState.appMode === 'explain'));
 
-            badge1.className = fermState.alcoholCleared
-                ? 'px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 whitespace-nowrap'
-                : 'px-2.5 py-1 rounded-full bg-amber-600 text-white whitespace-nowrap';
-            badge2.className = fermState.lacticCleared
-                ? 'px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 whitespace-nowrap'
-                : 'px-2.5 py-1 rounded-full bg-teal-600 text-white whitespace-nowrap';
-
-            if (both) {
-                stepLabel.textContent = 'COMPLETE';
-                stepLabel.className = 'text-xs font-bold text-emerald-600 uppercase tracking-wider';
-                instruction.textContent = '両方の発酵をクリア！下の比較まとめで違いを復習しよう。';
+            if (appState.appMode === 'explain') {
+                label.textContent = "EXPLAIN MODE";
+                inst.textContent = "どちらの発酵経路も自由に開いて，解答とポイント解説を確認できます。";
+            } else if (allDone) {
+                label.textContent = "COMPLETE!";
+                inst.textContent = "アルコール発酵・乳酸発酵の両方をクリアしました！下の比較表で整理しよう。";
             } else {
-                stepLabel.textContent = 'SELECT PATHWAY';
-                stepLabel.className = 'text-xs font-bold text-blue-600 uppercase tracking-wider';
-                instruction.textContent = 'どちらも酸素を使わずに「細胞質基質」で進む反応です。学びたい発酵を選ぼう。';
+                label.textContent = "SELECT PATHWAY";
+                inst.textContent = "どちらも酸素を使わずに「細胞質基質」で進む反応です。学びたい発酵を選ぼう。";
             }
         }
 
         function updateC4MapUI() {
-            const invLeaf = document.getElementById('c4-inv-leaf');
-            const invC4 = document.getElementById('c4-inv-c4');
-            const invCalvin = document.getElementById('c4-inv-calvin');
-            const invCom = document.getElementById('c4-inv-complete');
-            const sumCard = document.getElementById('c4-summary-card');
-            const stepLabel = document.getElementById('c4-map-step-label');
-            const instruction = document.getElementById('c4-map-instruction');
-            const badge1 = document.getElementById('c4-badge-step1');
-            const badge2 = document.getElementById('c4-badge-step2');
-            const badge3 = document.getElementById('c4-badge-step3');
+            const label = document.getElementById('c4-map-step-label');
+            const inst = document.getElementById('c4-map-instruction');
+            const allDone = appState.c4.doneLeaf && appState.c4.doneC4 && appState.c4.doneCalvin;
 
-            invLeaf.classList.toggle('hidden', !c4State.leafCleared);
-            invC4.classList.toggle('hidden', !c4State.c4Cleared);
-            invCalvin.classList.toggle('hidden', !c4State.calvinCleared);
-            const allCleared = c4State.leafCleared && c4State.c4Cleared && c4State.calvinCleared;
-            invCom.classList.toggle('hidden', !allCleared);
-            sumCard.classList.toggle('hidden', !allCleared);
+            setHidden('c4-inv-leaf', !appState.c4.doneLeaf);
+            setHidden('c4-inv-c4', !appState.c4.doneC4);
+            setHidden('c4-inv-calvin', !appState.c4.doneCalvin);
+            setHidden('c4-inv-complete', !allDone);
+            setHidden('c4-summary-card', !(allDone || appState.appMode === 'explain'));
 
-            badge1.className = c4State.leafCleared
-                ? 'px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 whitespace-nowrap'
-                : 'px-2.5 py-1 rounded-full bg-emerald-600 text-white whitespace-nowrap';
-            badge2.className = c4State.c4Cleared
-                ? 'px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 whitespace-nowrap'
-                : 'px-2.5 py-1 rounded-full bg-amber-600 text-white whitespace-nowrap';
-            badge3.className = c4State.calvinCleared
-                ? 'px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 whitespace-nowrap'
-                : 'px-2.5 py-1 rounded-full bg-teal-600 text-white whitespace-nowrap';
-
-            if (allCleared) {
-                stepLabel.textContent = 'COMPLETE';
-                stepLabel.className = 'text-xs font-bold text-emerald-600 uppercase tracking-wider';
-                instruction.textContent = '全3段階クリア！下の比較まとめでC3植物との違いを復習しよう。';
+            if (appState.appMode === 'explain') {
+                label.textContent = "EXPLAIN MODE";
+                inst.textContent = "葉の断面・C4回路・カルビン回路のすべてを自由に開いて確認できます。";
+            } else if (allDone) {
+                label.textContent = "COMPLETE!";
+                inst.textContent = "全3段階クリアしました！下の比較表でC3植物とC4植物の違いを整理しよう。";
             } else {
-                stepLabel.textContent = 'SELECT PATHWAY';
-                stepLabel.className = 'text-xs font-bold text-blue-600 uppercase tracking-wider';
-                instruction.textContent = 'C4植物の「葉の断面」「C4回路」「カルビン回路」を確認しよう。';
+                label.textContent = "SELECT PATHWAY";
+                inst.textContent = "C4植物の「葉の断面」「C4回路」「カルビン回路」を確認しよう。";
             }
         }
 
         function updateCamMapUI() {
-            const invCycle = document.getElementById('cam-inv-cycle');
-            const invC4 = document.getElementById('cam-inv-c4');
-            const invCalvin = document.getElementById('cam-inv-calvin');
-            const invCom = document.getElementById('cam-inv-complete');
-            const sumCard = document.getElementById('cam-summary-card');
-            const stepLabel = document.getElementById('cam-map-step-label');
-            const instruction = document.getElementById('cam-map-instruction');
-            const badge1 = document.getElementById('cam-badge-step1');
-            const badge2 = document.getElementById('cam-badge-step2');
-            const badge3 = document.getElementById('cam-badge-step3');
+            const label = document.getElementById('cam-map-step-label');
+            const inst = document.getElementById('cam-map-instruction');
+            const allDone = appState.cam.doneCycle && appState.cam.doneC4 && appState.cam.doneCalvin;
 
-            invCycle.classList.toggle('hidden', !camState.cycleCleared);
-            invC4.classList.toggle('hidden', !camState.c4Cleared);
-            invCalvin.classList.toggle('hidden', !camState.calvinCleared);
-            const allCleared = camState.cycleCleared && camState.c4Cleared && camState.calvinCleared;
-            invCom.classList.toggle('hidden', !allCleared);
-            sumCard.classList.toggle('hidden', !allCleared);
+            setHidden('cam-inv-cycle', !appState.cam.doneCycle);
+            setHidden('cam-inv-c4', !appState.cam.doneC4);
+            setHidden('cam-inv-calvin', !appState.cam.doneCalvin);
+            setHidden('cam-inv-complete', !allDone);
+            setHidden('cam-summary-card', !(allDone || appState.appMode === 'explain'));
 
-            badge1.className = camState.cycleCleared
-                ? 'px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 whitespace-nowrap'
-                : 'px-2.5 py-1 rounded-full bg-emerald-600 text-white whitespace-nowrap';
-            badge2.className = camState.c4Cleared
-                ? 'px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 whitespace-nowrap'
-                : 'px-2.5 py-1 rounded-full bg-amber-600 text-white whitespace-nowrap';
-            badge3.className = camState.calvinCleared
-                ? 'px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 whitespace-nowrap'
-                : 'px-2.5 py-1 rounded-full bg-teal-600 text-white whitespace-nowrap';
-
-            if (allCleared) {
-                stepLabel.textContent = 'COMPLETE';
-                stepLabel.className = 'text-xs font-bold text-emerald-600 uppercase tracking-wider';
-                instruction.textContent = '全3段階クリア！下の比較まとめでC3・C4・CAM植物の違いを復習しよう。';
+            if (appState.appMode === 'explain') {
+                label.textContent = "EXPLAIN MODE";
+                inst.textContent = "昼夜の分離・C4回路・カルビン回路のすべてを自由に開いて確認できます。";
+            } else if (allDone) {
+                label.textContent = "COMPLETE!";
+                inst.textContent = "全3段階クリアしました！下の比較表でC3・C4・CAM植物の違いを整理しよう。";
             } else {
-                stepLabel.textContent = 'SELECT PATHWAY';
-                stepLabel.className = 'text-xs font-bold text-blue-600 uppercase tracking-wider';
-                instruction.textContent = 'CAM植物の「昼夜の分離」「C4回路」「カルビン回路」を確認しよう。';
+                label.textContent = "SELECT PATHWAY";
+                inst.textContent = "CAM植物の「昼夜の分離」「C4回路」「カルビン回路」を確認しよう。";
             }
         }
 
-        document.getElementById('photo-zone-thylakoid').addEventListener('click', () => {
-            goToScene('photo-thylakoid');
-            if (appMode === 'explain') applyModeToAllStages();
-        });
-        document.getElementById('photo-zone-stroma').addEventListener('click', () => {
-            if (appMode !== 'explain' && !photoState.thylaCleared) return showToast('まずは「チラコイド膜」をクリアして ATP・NADPH を獲得しよう！');
-            goToScene('photo-calvin');
-            if (appMode === 'explain') applyModeToAllStages();
-        });
-        document.getElementById('resp-zone-cristae').addEventListener('click', () => {
-            if (!respState.tcaCleared) return showToast('まずは「マトリックス」でクエン酸回路をクリアしよう！');
-            goToScene('resp-etc');
-        });
+        /* ==================== 6. 全ステージ共通：問題/解説モードの描画 ==================== */
+        const STAGE_CONFIG = [
+            { track: 'resp', stage: 'glycolysis', title: '解糖系', marks: '①〜⑤' },
+            { track: 'resp', stage: 'tca', title: 'ピルビン酸酸化・クエン酸回路', marks: '①〜⑯' },
+            { track: 'resp', stage: 'etc', title: '電子伝達系・酸化的リン酸化', marks: '①〜⑦' },
+            { track: 'photo', stage: 'thylakoid', title: 'チラコイド膜', marks: '①〜⑦' },
+            { track: 'photo', stage: 'calvin', title: 'カルビン回路', marks: '①〜⑧' },
+            { track: 'ferm', stage: 'alcohol', title: 'アルコール発酵', marks: '①〜⑦' },
+            { track: 'ferm', stage: 'lactic', title: '乳酸発酵', marks: '①〜⑤' },
+            { track: 'c4', stage: 'leaf', title: '葉の断面と構造', marks: '①〜⑤' },
+            { track: 'c4', stage: 'c4', title: 'C4回路', marks: '①〜⑥' },
+            { track: 'c4', stage: 'calvin', title: 'カルビン回路', marks: '①〜⑤' },
+            { track: 'cam', stage: 'cycle', title: '昼夜の分離', marks: '①〜⑤' },
+            { track: 'cam', stage: 'c4', title: 'C4回路', marks: '①〜⑦' },
+            { track: 'cam', stage: 'calvin', title: 'カルビン回路', marks: '①〜⑤' }
+        ];
 
-        document.getElementById('ferm-card-alcohol').addEventListener('click', () => goToScene('ferm-alcohol'));
-        document.getElementById('ferm-card-lactic').addEventListener('click', () => goToScene('ferm-lactic'));
-
-        document.getElementById('c4-card-leaf').addEventListener('click', () => goToScene('c4-leaf'));
-        document.getElementById('c4-card-c4').addEventListener('click', () => goToScene('c4-c4'));
-        document.getElementById('c4-card-calvin').addEventListener('click', () => goToScene('c4-calvin'));
-
-        document.getElementById('cam-card-cycle').addEventListener('click', () => goToScene('cam-cycle'));
-        document.getElementById('cam-card-c4').addEventListener('click', () => goToScene('cam-c4'));
-        document.getElementById('cam-card-calvin').addEventListener('click', () => goToScene('cam-calvin'));
-
-        /* ステージクリアボタン */
-        document.getElementById('resp-btn-finish-glycolysis').addEventListener('click', () => { respState.glycoCleared = true; goToScene('resp-map'); showToast('ピルビン酸×2を獲得！マトリックスが解放されました。'); });
-        document.getElementById('resp-btn-finish-tca').addEventListener('click', () => { respState.tcaCleared = true; goToScene('resp-map'); showToast('NADH・FADH₂を獲得！ミトコンドリア内膜が解放されました。'); });
-        document.getElementById('resp-btn-finish-etc').addEventListener('click', () => { respState.etcCleared = true; goToScene('resp-map'); showToast('全経路クリア！おめでとうございます！'); });
-        document.getElementById('resp-btn-reset-all').addEventListener('click', () => resetTrack('resp'));
-
-        document.getElementById('photo-btn-finish-thylakoid').addEventListener('click', () => { photoState.thylaCleared = true; goToScene('photo-map'); showToast('ATP・NADPHを獲得！ストロマが解放されました。'); });
-        document.getElementById('photo-btn-finish-calvin').addEventListener('click', () => { photoState.calvinCleared = true; goToScene('photo-map'); showToast('光合成の全経路クリア！総収支を確認しよう！'); });
-        document.getElementById('photo-btn-reset-all').addEventListener('click', () => resetTrack('photo'));
-
-        document.getElementById('ferm-btn-finish-alcohol').addEventListener('click', () => { fermState.alcoholCleared = true; goToScene('ferm-map'); showToast('アルコール発酵クリア！'); });
-        document.getElementById('ferm-btn-finish-lactic').addEventListener('click', () => { fermState.lacticCleared = true; goToScene('ferm-map'); showToast('乳酸発酵クリア！'); });
-        document.getElementById('ferm-btn-reset-all').addEventListener('click', () => resetTrack('ferm'));
-
-        document.getElementById('c4-btn-finish-leaf').addEventListener('click', () => { c4State.leafCleared = true; goToScene('c4-map'); showToast('葉の断面クリア！'); });
-        document.getElementById('c4-btn-finish-c4').addEventListener('click', () => { c4State.c4Cleared = true; goToScene('c4-map'); showToast('C4回路クリア！'); });
-        document.getElementById('c4-btn-finish-calvin').addEventListener('click', () => { c4State.calvinCleared = true; goToScene('c4-map'); showToast('カルビン回路クリア！'); });
-        document.getElementById('c4-btn-reset-all').addEventListener('click', () => resetTrack('c4'));
-
-        document.getElementById('cam-btn-finish-cycle').addEventListener('click', () => { camState.cycleCleared = true; goToScene('cam-map'); showToast('昼夜の分離クリア！'); });
-        document.getElementById('cam-btn-finish-c4').addEventListener('click', () => { camState.c4Cleared = true; goToScene('cam-map'); showToast('C4回路クリア！'); });
-        document.getElementById('cam-btn-finish-calvin').addEventListener('click', () => { camState.calvinCleared = true; goToScene('cam-map'); showToast('カルビン回路クリア！'); });
-        document.getElementById('cam-btn-reset-all').addEventListener('click', () => resetTrack('cam'));
-
-        /* =========================================================
-         * 5. 共通 4択クイズモーダル
-         * ========================================================= */
-        const quizModal     = document.getElementById('quiz-modal');
-        const modalTag      = document.getElementById('modal-tag');
-        const modalQuestion = document.getElementById('modal-question');
-        const modalOptions  = document.getElementById('modal-options');
-        const modalFeedback = document.getElementById('modal-feedback');
-        const modalActions  = document.getElementById('modal-actions');
-
-        const stageTagMeta = {
-            resp:  {
-                glycolysis: { text: '解糖系 ', cls: 'inline-block text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-blue-100 text-blue-800 mb-1' },
-                tca:        { text: 'クエン酸回路 ', cls: 'inline-block text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 mb-1' },
-                etc:        { text: '電子伝達系 ', cls: 'inline-block text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 mb-1' }
-            },
-            photo: {
-                thylakoid:  { text: 'チラコイド膜 ', cls: 'inline-block text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 mb-1' },
-                calvin:     { text: 'カルビン回路 ', cls: 'inline-block text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 mb-1' }
-            },
-            ferm:  {
-                alcohol:    { text: 'アルコール発酵 ', cls: 'inline-block text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 mb-1' },
-                lactic:     { text: '乳酸発酵 ', cls: 'inline-block text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-teal-100 text-teal-800 mb-1' }
-            },
-            c4:    {
-                leaf:       { text: '葉の断面 ', cls: 'inline-block text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 mb-1' },
-                c4:         { text: 'C4回路 ', cls: 'inline-block text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 mb-1' },
-                calvin:     { text: 'カルビン回路 ', cls: 'inline-block text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-teal-100 text-teal-800 mb-1' }
-            },
-            cam:   {
-                cycle:      { text: '昼夜の分離 ', cls: 'inline-block text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 mb-1' },
-                c4:         { text: 'C4回路 ', cls: 'inline-block text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 mb-1' },
-                calvin:     { text: 'カルビン回路 ', cls: 'inline-block text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-teal-100 text-teal-800 mb-1' }
-            }
-        };
-
-        function shuffle(arr) {
-            const copy = [...arr];
-            for (let i = copy.length - 1; i > 0; i--) {
-                const j = Math.floor(Math.random() * (i + 1));
-                [copy[i], copy[j]] = [copy[j], copy[i]];
-            }
-            return copy;
+        function applySolvedButtonStyle(btn, displayText) {
+            btn.textContent = displayText;
+            btn.classList.add('solved');
+            btn.style.backgroundColor = '#ecfdf5';
+            btn.style.borderColor = '#10b981';
+            btn.style.color = '#065f46';
+            btn.style.whiteSpace = 'pre-line';
         }
 
-        function openQuiz(btnEl) {
-            const track = btnEl.dataset.track;
-            const stage = btnEl.dataset.stage;
-            const idx = Number(btnEl.dataset.idx);
-            const qData = questions[track][stage][idx];
-
-            if (appMode === 'explain') {
-                openExplainModal(track, stage, idx);
-                return;
-            }
-            if (solved[track][stage].has(idx)) return;
-
-            activeQuiz = { track, stage, idx, btnEl, qData };
-            const meta = stageTagMeta[track][stage];
-            modalTag.textContent = meta.text + qData.label;
-            modalTag.className = meta.cls;
-            modalQuestion.textContent = qData.q;
-            modalFeedback.classList.add('hidden');
-            modalActions.classList.add('hidden');
-            modalOptions.innerHTML = '';
-
-            shuffle(qData.options).forEach(opt => {
-                const b = document.createElement('button');
-                b.type = 'button';
-                b.textContent = opt;
-                b.className = 'w-full px-3.5 py-2.5 rounded-xl border-2 border-slate-200 bg-slate-50 hover:bg-blue-50 hover:border-blue-400 text-slate-800 font-bold text-sm transition-colors text-left';
-                b.addEventListener('click', () => handleAnswer(b, opt));
-                modalOptions.appendChild(b);
-            });
-            quizModal.classList.remove('hidden');
+        function resetButtonStyle(btn, mark) {
+            btn.textContent = mark;
+            btn.classList.remove('solved');
+            btn.style.backgroundColor = '';
+            btn.style.borderColor = '';
+            btn.style.color = '';
+            btn.style.whiteSpace = '';
         }
-
-        function handleAnswer(selectedBtn, opt) {
-            if (!activeQuiz) return;
-            const { track, stage, idx, btnEl, qData } = activeQuiz;
-            if (opt === qData.answer) {
-                modalOptions.querySelectorAll('button').forEach(b => b.disabled = true);
-                selectedBtn.className = 'w-full px-3.5 py-2.5 rounded-xl border-2 border-emerald-500 bg-emerald-100 text-emerald-900 font-extrabold text-sm text-left';
-                modalFeedback.className = 'rounded-xl p-3.5 text-sm font-semibold leading-relaxed bg-emerald-50 border border-emerald-200 text-emerald-900';
-                modalFeedback.textContent = '正解！ ' + qData.explain;
-                modalFeedback.classList.remove('hidden');
-                modalActions.classList.remove('hidden');
-
-                solved[track][stage].add(idx);
-                btnEl.textContent = qData.label + ' ' + qData.short;
-                btnEl.classList.add('solved');
-                btnEl.className = btnEl.className
-                    .replace(/border-dashed/g, 'border-solid')
-                    .replace(/bg-\w+-50|bg-white/g, 'bg-emerald-100')
-                    .replace(/text-\w+-\d+/g, 'text-emerald-900')
-                    .replace(/border-\w+-\d+/g, 'border-emerald-600');
-
-                if (track === 'resp' && stage === 'etc' && idx === 0) document.getElementById('resp-label-nadplus').setAttribute('opacity', '1');
-                if (track === 'resp' && stage === 'etc' && idx === 1) document.getElementById('resp-label-fad').setAttribute('opacity', '1');
-
-                updateProgress(track, stage);
-            } else {
-                selectedBtn.className = 'w-full px-3.5 py-2.5 rounded-xl border-2 border-rose-400 bg-rose-50 text-rose-800 font-bold text-sm text-left';
-                modalFeedback.className = 'rounded-xl p-3.5 text-sm font-semibold leading-relaxed bg-rose-50 border border-rose-200 text-rose-800';
-                modalFeedback.textContent = 'おしい！もう一度選んでみよう。';
-                modalFeedback.classList.remove('hidden');
-            }
-        }
-
-        function updateProgress(track, stage) {
-            const count = solved[track][stage].size;
-            const total = questions[track][stage].length;
-            const progEl = document.getElementById(`${track}-prog-${stage}`);
-            if (progEl) progEl.textContent = count;
-            if (count === total) {
-                const clearEl = document.getElementById(`${track}-clear-${stage}`);
-                if (clearEl) clearEl.classList.remove('hidden');
-                if (track === 'resp') {
-                    if (stage === 'glycolysis') respState.glycoCleared = true;
-                    if (stage === 'tca') respState.tcaCleared = true;
-                    if (stage === 'etc') respState.etcCleared = true;
-                } else if (track === 'photo') {
-                    if (stage === 'thylakoid') photoState.thylaCleared = true;
-                    if (stage === 'calvin') photoState.calvinCleared = true;
-                } else if (track === 'ferm') {
-                    if (stage === 'alcohol') fermState.alcoholCleared = true;
-                    if (stage === 'lactic') fermState.lacticCleared = true;
-                } else if (track === 'c4') {
-                    if (stage === 'leaf') c4State.leafCleared = true;
-                    if (stage === 'c4') c4State.c4Cleared = true;
-                    if (stage === 'calvin') c4State.calvinCleared = true;
-                } else if (track === 'cam') {
-                    if (stage === 'cycle') camState.cycleCleared = true;
-                    if (stage === 'c4') camState.c4Cleared = true;
-                    if (stage === 'calvin') camState.calvinCleared = true;
-                }
-            }
-        }
-
-        document.getElementById('modal-close').addEventListener('click', () => quizModal.classList.add('hidden'));
-        document.getElementById('modal-continue').addEventListener('click', () => quizModal.classList.add('hidden'));
-        quizModal.addEventListener('click', e => { if (e.target === quizModal) quizModal.classList.add('hidden'); });
-
-        /* =========================================================
-         * 6. 共通 解説モーダル・解説一覧生成
-         * ========================================================= */
-        const explainModal    = document.getElementById('explain-modal');
-        const explainTag      = document.getElementById('explain-tag');
-        const explainAnswer   = document.getElementById('explain-answer');
-        const explainQuestion = document.getElementById('explain-question');
-        const explainText     = document.getElementById('explain-text');
-
-        function openExplainModal(track, stage, idx) {
-            const qData = questions[track][stage][idx];
-            const meta = stageTagMeta[track][stage];
-            explainTag.textContent = meta.text + qData.label;
-            explainAnswer.textContent = qData.short;
-            explainQuestion.textContent = qData.q;
-            explainText.textContent = qData.explain;
-            explainModal.classList.remove('hidden');
-        }
-
-        document.getElementById('explain-close').addEventListener('click', () => explainModal.classList.add('hidden'));
-        document.getElementById('explain-ok').addEventListener('click', () => explainModal.classList.add('hidden'));
-        explainModal.addEventListener('click', e => { if (e.target === explainModal) explainModal.classList.add('hidden'); });
-
-        function renderExplainList(track, stage) {
-            const container = document.getElementById(`${track}-explain-items-${stage}`);
-            if (!container) return;
-            container.innerHTML = '';
-            questions[track][stage].forEach(item => {
-                const card = document.createElement('div');
-                card.className = 'bg-white border border-sky-200 rounded-xl p-3 space-y-1 shadow-sm';
-                card.innerHTML = `<div class="font-extrabold text-sky-900">${item.label} ${item.short}</div><div class="text-slate-600 leading-relaxed">${item.explain}</div>`;
-                container.appendChild(card);
-            });
-        }
-
-        /* =========================================================
-         * 7. モード切替（問題モード ⇔ 解説モード）
-         * ========================================================= */
-        const stageTitles = {
-            resp:  {
-                glycolysis: { quiz: '解糖系 — 空欄①〜⑤をタップして答えよう。', explain: '解糖系 — 解答・解説モード（①〜⑤をタップして詳細表示）' },
-                tca:        { quiz: 'ピルビン酸酸化・クエン酸回路 — 反応順に①〜⑯を答えよう。', explain: 'ピルビン酸酸化・クエン酸回路 — 解答・解説モード（①〜⑯）' },
-                etc:        { quiz: '電子伝達系・酸化的リン酸化 — ①〜⑦を答えよう。', explain: '電子伝達系・酸化的リン酸化 — 解答・解説モード（①〜⑦）' }
-            },
-            photo: {
-                thylakoid:  { quiz: 'チラコイド膜 — 空欄①〜⑦をタップして答えよう。', explain: 'チラコイド膜 — 解答・解説モード（①〜⑦をタップして詳細表示）' },
-                calvin:     { quiz: 'カルビン回路 — 空欄①〜⑧をタップして答えよう。', explain: 'カルビン回路 — 解答・解説モード（①〜⑧をタップして詳細表示）' }
-            },
-            ferm:  {
-                alcohol:    { quiz: 'アルコール発酵 — 空欄①〜⑦をタップして答えよう。', explain: 'アルコール発酵 — 解答・解説モード（①〜⑦をタップして詳細表示）' },
-                lactic:     { quiz: '乳酸発酵 — 空欄①〜⑤をタップして答えよう。', explain: '乳酸発酵 — 解答・解説モード（①〜⑤をタップして詳細表示）' }
-            },
-            c4:    {
-                leaf:       { quiz: '葉の断面と構造 — 空欄①〜⑤をタップして答えよう。', explain: '葉の断面と構造 — 解答・解説モード（①〜⑤をタップして詳細表示）' },
-                c4:         { quiz: 'C4回路 — 空欄①〜⑥をタップして答えよう。', explain: 'C4回路 — 解答・解説モード（①〜⑥をタップして詳細表示）' },
-                calvin:     { quiz: 'カルビン回路 — 空欄①〜⑤をタップして答えよう。', explain: 'カルビン回路 — 解答・解説モード（①〜⑤をタップして詳細表示）' }
-            },
-            cam:   {
-                cycle:      { quiz: '昼夜の分離 — 空欄①〜⑤をタップして答えよう。', explain: '昼夜の分離 — 解答・解説モード（①〜⑤をタップして詳細表示）' },
-                c4:         { quiz: 'C4回路 — 空欄①〜⑦をタップして答えよう。', explain: 'C4回路 — 解答・解説モード（①〜⑦をタップして詳細表示）' },
-                calvin:     { quiz: 'カルビン回路 — 空欄①〜⑤をタップして答えよう。', explain: 'カルビン回路 — 解答・解説モード（①〜⑤をタップして詳細表示）' }
-            }
-        };
-
-        document.querySelectorAll('.blank-node').forEach(btn => {
-            btn.dataset.origClass = btn.className;
-            btn.dataset.origText = btn.textContent;
-            btn.addEventListener('click', () => openQuiz(btn));
-        });
 
         function applyModeToAllStages() {
-            const isExplain = (appMode === 'explain');
+            const isExplain = appState.appMode === 'explain';
 
-            modeBtnQuiz.className = isExplain
-                ? 'px-3 py-1 rounded-lg text-xs font-extrabold transition-all text-slate-600 hover:text-slate-900 whitespace-nowrap'
-                : 'px-3 py-1 rounded-lg text-xs font-extrabold transition-all bg-blue-600 text-white shadow-sm whitespace-nowrap';
-            modeBtnExplain.className = isExplain
-                ? 'px-3 py-1 rounded-lg text-xs font-extrabold transition-all bg-sky-600 text-white shadow-sm whitespace-nowrap'
-                : 'px-3 py-1 rounded-lg text-xs font-extrabold transition-all text-slate-600 hover:text-slate-900 whitespace-nowrap';
+            STAGE_CONFIG.forEach(({ track, stage, title, marks }) => {
+                const items = ALL_QUIZ_DATA[track][stage];
+                const solvedSet = appState.solved[track][stage];
+                const progEl = document.getElementById(`${track}-prog-${stage}`);
+                const progBadge = document.getElementById(`${track}-badge-prog-${stage}`);
+                const titleEl = document.getElementById(`${track}-title-${stage}`);
+                const clearEl = document.getElementById(`${track}-clear-${stage}`);
+                const explainBox = document.getElementById(`${track}-explain-list-${stage}`);
+                const explainItems = document.getElementById(`${track}-explain-items-${stage}`);
 
-            document.querySelectorAll('.blank-node').forEach(btn => {
+                // 各空欄ボタンの見た目更新
+                document.querySelectorAll(`.blank-node[data-track="${track}"][data-stage="${stage}"]`).forEach(btn => {
+                    const idx = Number(btn.dataset.idx);
+                    const q = items[idx];
+                    if (isExplain || solvedSet.has(idx)) {
+                        applySolvedButtonStyle(btn, `${q.mark} ${q.display}`);
+                    } else {
+                        resetButtonStyle(btn, q.mark);
+                    }
+                });
+
+                // 呼吸ETCの補酵素ラベル
+                if (track === 'resp' && stage === 'etc') {
+                    const nadLbl = document.getElementById('resp-label-nadplus');
+                    const fadLbl = document.getElementById('resp-label-fad');
+                    if (nadLbl) nadLbl.setAttribute('opacity', (isExplain || solvedSet.has(0)) ? '1' : '0');
+                    if (fadLbl) fadLbl.setAttribute('opacity', (isExplain || solvedSet.has(1)) ? '1' : '0');
+                }
+
+                // 進捗・タイトル・解説一覧
+                if (isExplain) {
+                    if (progBadge) progBadge.classList.add('hidden');
+                    if (titleEl) titleEl.textContent = `${title} — 解説モード（全解答とポイント解説を表示中）`;
+                    if (clearEl) clearEl.classList.add('hidden');
+                    if (explainBox && explainItems) {
+                        explainItems.innerHTML = items.map(item => `
+                            <div class="bg-white border border-sky-200 rounded-xl p-3">
+                                <div class="font-extrabold text-slate-900 mb-1">${item.mark} ${item.label}</div>
+                                <p class="text-slate-600 leading-relaxed">${item.explain}</p>
+                            </div>
+                        `).join('');
+                        explainBox.classList.remove('hidden');
+                    }
+                } else {
+                    if (progBadge) progBadge.classList.remove('hidden');
+                    if (progEl) progEl.textContent = solvedSet.size;
+                    if (titleEl) titleEl.textContent = `${title} — 空欄${marks}をタップして答えよう。`;
+                    if (explainBox) explainBox.classList.add('hidden');
+                    if (clearEl) clearEl.classList.toggle('hidden', solvedSet.size !== items.length);
+                }
+            });
+        }
+
+        /* ==================== 7. 共通 4択モーダル処理 ==================== */
+        function openQuizModal(track, stage, idx) {
+            if (appState.appMode === 'explain') return;
+            const q = ALL_QUIZ_DATA[track][stage][idx];
+            if (!q || appState.solved[track][stage].has(idx)) return;
+
+            activeQuiz = { track, stage, idx };
+            document.getElementById('modal-stage-tag').textContent = q.tag;
+            document.getElementById('modal-q-title').textContent = `問題 ${q.mark}`;
+            document.getElementById('modal-q-prompt').textContent = q.prompt;
+
+            const choicesEl = document.getElementById('modal-choices');
+            const feedbackEl = document.getElementById('modal-feedback');
+            const continueBtn = document.getElementById('modal-continue-btn');
+            feedbackEl.classList.add('hidden');
+            continueBtn.classList.add('hidden');
+            choicesEl.innerHTML = '';
+
+            shuffleArray(q.choices).forEach(choiceText => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = "w-full text-left px-4 py-3 rounded-xl border-2 border-slate-200 hover:border-blue-400 hover:bg-blue-50 text-sm font-bold text-slate-800 transition-colors";
+                btn.textContent = choiceText;
+                btn.addEventListener('click', () => handleAnswer(choiceText, btn));
+                choicesEl.appendChild(btn);
+            });
+
+            document.getElementById('quiz-modal').classList.remove('hidden');
+        }
+
+        function handleAnswer(selected, clickedBtn) {
+            if (!activeQuiz) return;
+            const { track, stage, idx } = activeQuiz;
+            const q = ALL_QUIZ_DATA[track][stage][idx];
+            const feedbackEl = document.getElementById('modal-feedback');
+            const continueBtn = document.getElementById('modal-continue-btn');
+            const allBtns = document.getElementById('modal-choices').querySelectorAll('button');
+
+            if (selected === q.answer) {
+                allBtns.forEach(b => b.disabled = true);
+                clickedBtn.className = "w-full text-left px-4 py-3 rounded-xl border-2 border-emerald-500 bg-emerald-50 text-sm font-bold text-emerald-900";
+                feedbackEl.className = "rounded-xl p-3.5 text-xs sm:text-sm font-bold leading-relaxed bg-emerald-50 border border-emerald-200 text-emerald-900";
+                feedbackEl.innerHTML = `⭕ 正解！「${q.answer}」<br><span class="font-medium text-emerald-800">${q.explain}</span>`;
+                feedbackEl.classList.remove('hidden');
+                continueBtn.classList.remove('hidden');
+
+                appState.solved[track][stage].add(idx);
+                applyModeToAllStages();
+            } else {
+                clickedBtn.className = "w-full text-left px-4 py-3 rounded-xl border-2 border-rose-400 bg-rose-50 text-sm font-bold text-rose-900";
+                clickedBtn.disabled = true;
+                feedbackEl.className = "rounded-xl p-3.5 text-xs sm:text-sm font-bold leading-relaxed bg-rose-50 border border-rose-200 text-rose-800";
+                feedbackEl.textContent = "× おしい！もう一度よく考えてみよう。";
+                feedbackEl.classList.remove('hidden');
+            }
+        }
+
+        function closeQuizModal() {
+            document.getElementById('quiz-modal').classList.add('hidden');
+            activeQuiz = null;
+        }
+
+        /* ==================== 8. リセット機能 ==================== */
+        function resetTrackProgress(track) {
+            Object.keys(appState.solved[track]).forEach(stage => {
+                appState.solved[track][stage].clear();
+            });
+            if (track === 'resp') {
+                appState.resp = { step: 1, finished: false };
+                goToScene('resp', 'resp-scene-map');
+            } else if (track === 'photo') {
+                appState.photo = { step: 1, finished: false };
+                goToScene('photo', 'photo-scene-map');
+            } else if (track === 'ferm') {
+                appState.ferm = { doneAlcohol: false, doneLactic: false };
+                goToScene('ferm', 'ferm-scene-map');
+            } else if (track === 'c4') {
+                appState.c4 = { doneLeaf: false, doneC4: false, doneCalvin: false };
+                goToScene('c4', 'c4-scene-map');
+            } else if (track === 'cam') {
+                appState.cam = { doneCycle: false, doneC4: false, doneCalvin: false };
+                goToScene('cam', 'cam-scene-map');
+            }
+        }
+
+        /* ==================== 9. イベントリスナー登録 ==================== */
+        window.addEventListener('DOMContentLoaded', () => {
+            // 共通ヘッダー・モーダル
+            document.getElementById('btn-back-home').addEventListener('click', () => goToScene('home', 'scene-home'));
+            document.getElementById('btn-back-map').addEventListener('click', () => {
+                if (appState.currentTrack !== 'home') {
+                    goToScene(appState.currentTrack, `${appState.currentTrack}-scene-map`);
+                }
+            });
+            document.getElementById('btn-reset-header').addEventListener('click', () => {
+                if (appState.currentTrack !== 'home') resetTrackProgress(appState.currentTrack);
+            });
+
+            document.getElementById('mode-btn-quiz').addEventListener('click', () => {
+                appState.appMode = 'quiz';
+                updateModeButtonsUI();
+                applyModeToAllStages();
+                if (appState.currentTrack === 'resp') updateRespMapUI();
+                if (appState.currentTrack === 'photo') updatePhotoMapUI();
+                if (appState.currentTrack === 'ferm') updateFermMapUI();
+                if (appState.currentTrack === 'c4') updateC4MapUI();
+                if (appState.currentTrack === 'cam') updateCamMapUI();
+            });
+            document.getElementById('mode-btn-explain').addEventListener('click', () => {
+                appState.appMode = 'explain';
+                updateModeButtonsUI();
+                applyModeToAllStages();
+                if (appState.currentTrack === 'resp') updateRespMapUI();
+                if (appState.currentTrack === 'photo') updatePhotoMapUI();
+                if (appState.currentTrack === 'ferm') updateFermMapUI();
+                if (appState.currentTrack === 'c4') updateC4MapUI();
+                if (appState.currentTrack === 'cam') updateCamMapUI();
+            });
+
+            document.getElementById('modal-close-btn').addEventListener('click', closeQuizModal);
+            document.getElementById('modal-continue-btn').addEventListener('click', closeQuizModal);
+            document.getElementById('quiz-modal').addEventListener('click', (e) => {
+                if (e.target.id === 'quiz-modal') closeQuizModal();
+            });
+            document.getElementById('info-modal-ok').addEventListener('click', () => {
+                document.getElementById('info-modal').classList.add('hidden');
+            });
+
+            // 全空欄ボタン（委譲）
+            document.body.addEventListener('click', (e) => {
+                const btn = e.target.closest('.blank-node');
+                if (!btn) return;
                 const track = btn.dataset.track;
                 const stage = btn.dataset.stage;
                 const idx = Number(btn.dataset.idx);
-                const qData = questions[track][stage][idx];
-
-                if (isExplain) {
-                    btn.textContent = qData.label + ' ' + qData.short;
-                    btn.className = btn.dataset.origClass
-                        .replace(/border-dashed/g, 'border-solid')
-                        .replace(/bg-\w+-50|bg-white/g, 'bg-sky-50')
-                        .replace(/text-\w+-\d+/g, 'text-sky-900')
-                        .replace(/border-\w+-\d+/g, 'border-sky-500');
-                    btn.classList.remove('solved');
-                } else {
-                    if (solved[track][stage].has(idx)) {
-                        btn.textContent = qData.label + ' ' + qData.short;
-                        btn.className = btn.dataset.origClass
-                            .replace(/border-dashed/g, 'border-solid')
-                            .replace(/bg-\w+-50|bg-white/g, 'bg-emerald-100')
-                            .replace(/text-\w+-\d+/g, 'text-emerald-900')
-                            .replace(/border-\w+-\d+/g, 'border-emerald-600');
-                        btn.classList.add('solved');
-                    } else {
-                        btn.textContent = btn.dataset.origText;
-                        btn.className = btn.dataset.origClass;
-                        btn.classList.remove('solved');
-                    }
+                if (track && stage && !Number.isNaN(idx)) {
+                    openQuizModal(track, stage, idx);
                 }
             });
 
-            Object.keys(stageTitles).forEach(track => {
-                Object.keys(stageTitles[track]).forEach(stage => {
-                    const titleEl = document.getElementById(`${track}-title-${stage}`);
-                    const progBadge = document.getElementById(`${track}-badge-prog-${stage}`);
-                    const expList = document.getElementById(`${track}-explain-list-${stage}`);
-                    if (titleEl) titleEl.textContent = isExplain ? stageTitles[track][stage].explain : stageTitles[track][stage].quiz;
-                    if (progBadge) progBadge.classList.toggle('hidden', isExplain);
-                    if (expList) {
-                        expList.classList.toggle('hidden', !isExplain);
-                        if (isExplain) renderExplainList(track, stage);
-                    }
-                });
+            // ホームカード（5コース）
+            document.getElementById('hub-btn-resp').addEventListener('click', () => goToScene('resp', 'resp-scene-map'));
+            document.getElementById('hub-btn-photo').addEventListener('click', () => goToScene('photo', 'photo-scene-map'));
+            document.getElementById('hub-btn-ferm').addEventListener('click', () => goToScene('ferm', 'ferm-scene-map'));
+            document.getElementById('hub-btn-c4').addEventListener('click', () => goToScene('c4', 'c4-scene-map'));
+            document.getElementById('hub-btn-cam').addEventListener('click', () => goToScene('cam', 'cam-scene-map'));
+
+            // 呼吸マップ操作
+            document.getElementById('resp-zone-cytoplasm').addEventListener('click', () => goToScene('resp', 'resp-scene-glycolysis'));
+            document.getElementById('resp-zone-matrix').addEventListener('click', () => {
+                if (appState.appMode === 'quiz' && appState.resp.step < 2) {
+                    showInfo("まずは解糖系から！", "まだピルビン酸が手に入っていません。先に「細胞質基質」をタップして解糖系をクリアしよう。");
+                    return;
+                }
+                goToScene('resp', 'resp-scene-tca');
             });
+            document.getElementById('resp-zone-cristae').addEventListener('click', () => {
+                if (appState.appMode === 'quiz' && appState.resp.step < 3) {
+                    showInfo("まだ進めないよ！", "先に解糖系とクエン酸回路をクリアして，NADH・FADH₂を手に入れよう。");
+                    return;
+                }
+                goToScene('resp', 'resp-scene-etc');
+            });
+            document.getElementById('resp-btn-finish-glycolysis').addEventListener('click', () => {
+                appState.resp.step = Math.max(appState.resp.step, 2);
+                goToScene('resp', 'resp-scene-map');
+            });
+            document.getElementById('resp-btn-finish-tca').addEventListener('click', () => {
+                appState.resp.step = Math.max(appState.resp.step, 3);
+                goToScene('resp', 'resp-scene-map');
+            });
+            document.getElementById('resp-btn-finish-etc').addEventListener('click', () => {
+                appState.resp.finished = true;
+                goToScene('resp', 'resp-scene-map');
+            });
+            document.getElementById('resp-btn-reset-all').addEventListener('click', () => resetTrackProgress('resp'));
 
-            document.getElementById('resp-label-nadplus').setAttribute('opacity', (isExplain || solved.resp.etc.has(0)) ? '1' : '0');
-            document.getElementById('resp-label-fad').setAttribute('opacity', (isExplain || solved.resp.etc.has(1)) ? '1' : '0');
+            // 光合成マップ操作
+            document.getElementById('photo-zone-thylakoid').addEventListener('click', () => goToScene('photo', 'photo-scene-thylakoid'));
+            document.getElementById('photo-zone-stroma').addEventListener('click', () => {
+                if (appState.appMode === 'quiz' && appState.photo.step < 2) {
+                    showInfo("まだ進めないよ！", "先に「チラコイド膜」をタップして光化学反応をクリアし，ATPとNADPHを手に入れよう。");
+                    return;
+                }
+                goToScene('photo', 'photo-scene-calvin');
+            });
+            document.getElementById('photo-btn-finish-thylakoid').addEventListener('click', () => {
+                appState.photo.step = Math.max(appState.photo.step, 2);
+                goToScene('photo', 'photo-scene-map');
+            });
+            document.getElementById('photo-btn-finish-calvin').addEventListener('click', () => {
+                appState.photo.finished = true;
+                goToScene('photo', 'photo-scene-map');
+            });
+            document.getElementById('photo-btn-reset-all').addEventListener('click', () => resetTrackProgress('photo'));
 
-            if (currentScene === 'photo-map') updatePhotoMapUI();
-        }
+            // 発酵マップ操作
+            document.getElementById('ferm-card-alcohol').addEventListener('click', () => goToScene('ferm', 'ferm-scene-alcohol'));
+            document.getElementById('ferm-card-lactic').addEventListener('click', () => goToScene('ferm', 'ferm-scene-lactic'));
+            document.getElementById('ferm-btn-finish-alcohol').addEventListener('click', () => {
+                appState.ferm.doneAlcohol = true;
+                goToScene('ferm', 'ferm-scene-map');
+            });
+            document.getElementById('ferm-btn-finish-lactic').addEventListener('click', () => {
+                appState.ferm.doneLactic = true;
+                goToScene('ferm', 'ferm-scene-map');
+            });
+            document.getElementById('ferm-btn-reset-all').addEventListener('click', () => resetTrackProgress('ferm'));
 
-        modeBtnQuiz.addEventListener('click', () => { appMode = 'quiz'; applyModeToAllStages(); });
-        modeBtnExplain.addEventListener('click', () => { appMode = 'explain'; applyModeToAllStages(); });
+            // C4植物マップ操作
+            document.getElementById('c4-card-leaf').addEventListener('click', () => goToScene('c4', 'c4-scene-leaf'));
+            document.getElementById('c4-card-c4').addEventListener('click', () => goToScene('c4', 'c4-scene-c4'));
+            document.getElementById('c4-card-calvin').addEventListener('click', () => goToScene('c4', 'c4-scene-calvin'));
+            document.getElementById('c4-btn-finish-leaf').addEventListener('click', () => {
+                appState.c4.doneLeaf = true;
+                goToScene('c4', 'c4-scene-map');
+            });
+            document.getElementById('c4-btn-finish-c4').addEventListener('click', () => {
+                appState.c4.doneC4 = true;
+                goToScene('c4', 'c4-scene-map');
+            });
+            document.getElementById('c4-btn-finish-calvin').addEventListener('click', () => {
+                appState.c4.doneCalvin = true;
+                goToScene('c4', 'c4-scene-map');
+            });
+            document.getElementById('c4-btn-reset-all').addEventListener('click', () => resetTrackProgress('c4'));
 
-        /* =========================================================
-         * 8. トラック別リセット
-         * ========================================================= */
-        function resetTrack(track) {
-            if (track === 'resp') {
-                respState.glycoCleared = respState.tcaCleared = respState.etcCleared = false;
-                ['glycolysis', 'tca', 'etc'].forEach(st => {
-                    solved.resp[st].clear();
-                    document.getElementById(`resp-prog-${st}`).textContent = '0';
-                    document.getElementById(`resp-clear-${st}`).classList.add('hidden');
-                });
-                applyModeToAllStages();
-                goToScene('resp-map');
-            } else if (track === 'photo') {
-                photoState.thylaCleared = photoState.calvinCleared = false;
-                ['thylakoid', 'calvin'].forEach(st => {
-                    solved.photo[st].clear();
-                    document.getElementById(`photo-prog-${st}`).textContent = '0';
-                    document.getElementById(`photo-clear-${st}`).classList.add('hidden');
-                });
-                applyModeToAllStages();
-                goToScene('photo-map');
-            } else if (track === 'ferm') {
-                fermState.alcoholCleared = fermState.lacticCleared = false;
-                ['alcohol', 'lactic'].forEach(st => {
-                    solved.ferm[st].clear();
-                    document.getElementById(`ferm-prog-${st}`).textContent = '0';
-                    document.getElementById(`ferm-clear-${st}`).classList.add('hidden');
-                });
-                applyModeToAllStages();
-                goToScene('ferm-map');
-            } else if (track === 'c4') {
-                c4State.leafCleared = c4State.c4Cleared = c4State.calvinCleared = false;
-                ['leaf', 'c4', 'calvin'].forEach(st => {
-                    solved.c4[st].clear();
-                    document.getElementById(`c4-prog-${st}`).textContent = '0';
-                    document.getElementById(`c4-clear-${st}`).classList.add('hidden');
-                });
-                applyModeToAllStages();
-                goToScene('c4-map');
-            } else if (track === 'cam') {
-                camState.cycleCleared = camState.c4Cleared = camState.calvinCleared = false;
-                ['cycle', 'c4', 'calvin'].forEach(st => {
-                    solved.cam[st].clear();
-                    document.getElementById(`cam-prog-${st}`).textContent = '0';
-                    document.getElementById(`cam-clear-${st}`).classList.add('hidden');
-                });
-                applyModeToAllStages();
-                goToScene('cam-map');
-            }
-            showToast('最初からやり直せます！');
-        }
+            // CAM植物マップ操作
+            document.getElementById('cam-card-cycle').addEventListener('click', () => goToScene('cam', 'cam-scene-cycle'));
+            document.getElementById('cam-card-c4').addEventListener('click', () => goToScene('cam', 'cam-scene-c4'));
+            document.getElementById('cam-card-calvin').addEventListener('click', () => goToScene('cam', 'cam-scene-calvin'));
+            document.getElementById('cam-btn-finish-cycle').addEventListener('click', () => {
+                appState.cam.doneCycle = true;
+                goToScene('cam', 'cam-scene-map');
+            });
+            document.getElementById('cam-btn-finish-c4').addEventListener('click', () => {
+                appState.cam.doneC4 = true;
+                goToScene('cam', 'cam-scene-map');
+            });
+            document.getElementById('cam-btn-finish-calvin').addEventListener('click', () => {
+                appState.cam.doneCalvin = true;
+                goToScene('cam', 'cam-scene-map');
+            });
+            document.getElementById('cam-btn-reset-all').addEventListener('click', () => resetTrackProgress('cam'));
 
-        /* 初期画面表示 */
-        goToScene('home');
+            // 初期表示
+            updateModeButtonsUI();
+            goToScene('home', 'scene-home');
+        });
     </script>
 </body>
 </html>
